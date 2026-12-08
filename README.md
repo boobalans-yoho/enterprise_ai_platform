@@ -335,3 +335,17 @@ A Python-based enterprise AI project demonstrating document intelligence, retrie
 
 *Built with Python, FastAPI, PostgreSQL, RAG, Machine Learning, NLP, and AI.*
 
+
+---
+
+## 🎬 Project Demo & Presentation
+
+Explore the Enterprise AI Customer Intelligence Platform through the demo and presentation below.
+
+### ▶ Demo Video
+[Watch the Complete Project Demo](https://github.com/boobalans-yoho/enterprise_ai_platform/blob/main/demo/enterprise_ai_platform_demo.mp4)
+
+### 📊 PowerPoint Presentation
+[View / Download Project Presentation](https://github.com/boobalans-yoho/enterprise_ai_platform/blob/main/docs/presentation/Enterprise_AI_Customer_Intelligence_Platform_Presentation.pptx)
+
+---
