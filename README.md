@@ -1,84 +1,70 @@
-# Enterprise AI Customer Intelligence & Operations Platform
+﻿# Enterprise AI Customer Intelligence & Operations Platform
 
-An enterprise-grade AI platform that combines **Retrieval-Augmented Generation (RAG), intelligent AI agents, document intelligence, machine learning, NLP, and business analytics** to support customer intelligence and business operations.
+An enterprise-oriented AI platform integrating **Retrieval-Augmented Generation (RAG), intelligent AI agents, document intelligence, machine learning, NLP, and business analytics**.
 
-The platform enables users to upload enterprise documents, search relevant information, interact with an AI assistant, execute knowledge-based agent workflows, and monitor platform activity through an analytics dashboard.
-
----
+The platform enables users to upload enterprise documents, search business knowledge, interact with an AI assistant, execute AI agent workflows, and monitor platform activity through a web dashboard.
 
 ## Project Overview
 
-The Enterprise AI Customer Intelligence & Operations Platform is designed to transform business documents and customer information into actionable insights through AI-powered workflows.
-
-It integrates a FastAPI backend, PostgreSQL database, hybrid document retrieval, LLM-based answer generation, intelligent agent workflows, and a web-based dashboard.
+This project combines a FastAPI backend, PostgreSQL database, hybrid document retrieval, LLM-powered response generation, machine learning modules, and a web-based dashboard.
 
 ## Key Features
 
 ### 1. Document Intelligence
-- Upload PDF, DOCX, TXT, and CSV documents.
-- Extract and process document content.
-- Split documents into manageable text chunks.
-- Generate semantic embeddings.
-- Prevent duplicate document uploads using SHA-256 hashing.
-- Store document metadata in PostgreSQL.
+- PDF, DOCX, TXT, and CSV document processing.
+- Text extraction and document chunking.
+- Semantic embedding generation.
+- SHA-256-based duplicate upload prevention.
+- Document metadata persistence using PostgreSQL.
 
 ### 2. Hybrid Knowledge Search
-- Semantic search using FAISS vector storage.
-- Keyword-based retrieval using BM25.
-- Hybrid retrieval using Reciprocal Rank Fusion (RRF).
-- Cross-encoder-based result reranking.
-- Retrieve relevant information from enterprise documents.
+- FAISS-based semantic retrieval.
+- BM25 keyword retrieval.
+- Reciprocal Rank Fusion (RRF).
+- Cross-encoder reranking.
+- Context-aware enterprise document retrieval.
 
 ### 3. AI Assistant
-- Ask natural-language questions about uploaded documents.
-- Generate context-grounded AI responses.
-- Retrieve relevant document passages.
-- Provide source references and page citations.
-- Maintain conversation history.
+- Natural-language question answering.
+- Context-grounded responses.
+- Source references and page citations.
+- Conversation history management.
 
 ### 4. AI Agent
-- Execute knowledge-based tasks.
-- Plan tasks using an agent planner.
-- Search enterprise knowledge sources.
-- Generate structured responses.
-- Maintain agent execution history.
-- Apply input, output, PII, and budget guardrails.
+- Knowledge-based task execution.
+- Agent planning and tool orchestration.
+- Structured task responses.
+- Execution history.
+- Input, output, PII, and budget guardrails.
 
 ### 5. Business Analytics
-- Monitor document statistics.
-- View document distribution by file type.
-- Track knowledge search activity.
-- Monitor AI assistant conversations.
-- View AI agent execution status.
-- Access analytics through the dashboard.
+- Document statistics and distribution.
+- Knowledge search activity.
+- AI assistant conversation monitoring.
+- AI agent execution status.
+- Dashboard-based analytics.
 
 ### 6. Machine Learning
-Includes modules for:
 - Customer churn prediction.
 - Revenue prediction.
 - Customer segmentation.
-- Model inference.
-- Model evaluation and preprocessing.
+- Model inference and evaluation.
+- Data preprocessing.
 
 ### 7. Natural Language Processing
-Includes:
-- Entity extraction.
+- Named entity extraction.
 - Sentiment analysis.
 - Ticket classification.
-- Neural network-based NLP.
-- Transformer-based NLP processing.
-
----
+- Neural network and transformer-based NLP modules.
 
 ## Technology Stack
 
 | Layer | Technologies |
 |---|---|
 | Backend | Python, FastAPI |
-| Database | PostgreSQL |
-| ORM | SQLAlchemy |
+| Database | PostgreSQL, SQLAlchemy |
 | AI / LLM | OpenRouter-compatible LLM integration |
-| RAG | FAISS, BM25, Hybrid Search |
+| RAG | FAISS, BM25, Hybrid Search, RRF |
 | Embeddings | Sentence Transformers |
 | Reranking | Cross-Encoder |
 | Machine Learning | Scikit-learn, NumPy, Pandas |
@@ -87,131 +73,126 @@ Includes:
 | API Documentation | Swagger / OpenAPI |
 | Testing | Pytest, pytest-cov |
 
----
-
 ## System Architecture
 
 ```text
-                 USER
-                  |
-                  v
-          WEB DASHBOARD
-          HTML / CSS / JS
-                  |
-                  v
-          FASTAPI BACKEND
-                  |
-       +----------+----------+
-       |          |          |
-       v          v          v
-  DOCUMENT     AI CHAT     AI AGENT
-  INTELLIGENCE ASSISTANT   WORKFLOW
-       |          |          |
-       +----------+----------+
-                  |
-                  v
-           RAG PIPELINE
-                  |
-       +----------+----------+
-       |          |          |
-       v          v          v
-     FAISS      BM25     CROSS-ENCODER
-       |          |          |
-       +----------+----------+
-                  |
-                  v
-           LLM GENERATION
-                  |
-                  v
-          GROUNDED ANSWERS
-                  |
-                  v
-          POSTGRESQL DATABASE
+                         USER
+                           |
+                           v
+                    WEB DASHBOARD
+                     HTML / CSS / JS
+                           |
+                           v
+                    FASTAPI BACKEND
+                           |
+             +-------------+-------------+
+             |             |             |
+             v             v             v
+        DOCUMENT        AI CHAT       AI AGENT
+       INTELLIGENCE     ASSISTANT     WORKFLOW
+             |             |             |
+             +-------------+-------------+
+                           |
+                           v
+                      RAG PIPELINE
+                           |
+              +------------+------------+
+              |            |            |
+              v            v            v
+            FAISS         BM25     CROSS-ENCODER
+              |            |            |
+              +------------+------------+
+                           |
+                           v
+                     LLM GENERATION
+                           |
+                           v
+                    GROUNDED ANSWERS
+                           |
+                           v
+                     POSTGRESQL
 ```
-
----
 
 ## Project Structure
 
 ```text
 enterprise_ai_platform/
-│
-├── app/
-│   ├── agent/
-│   │   ├── core.py
-│   │   ├── planner.py
-│   │   ├── approval.py
-│   │   ├── audit.py
-│   │   ├── memory.py
-│   │   └── tools/
-│   │
-│   ├── analytics/
-│   │   ├── api.py
-│   │   ├── events.py
-│   │   ├── aggregations.py
-│   │   └── visualization.py
-│   │
-│   ├── document_analyzer/
-│   ├── guards/
-│   ├── ingestion/
-│   ├── ml/
-│   ├── nlp/
-│   │
-│   ├── rag/
-│   │   ├── api/
-│   │   ├── bm25.py
-│   │   ├── chunker.py
-│   │   ├── embeddings.py
-│   │   ├── hybrid_search.py
-│   │   ├── pipeline.py
-│   │   ├── reranker.py
-│   │   ├── vector_store.py
-│   │   └── generator.py
-│   │
-│   ├── services/
-│   ├── config.py
-│   ├── database.py
-│   └── main.py
-│
-├── frontend/
-│   ├── index.html
-│   ├── style.css
-│   └── script.js
-│
-├── tests/
-├── models/
-├── backups/
-├── requirements.txt
-└── README.md
+|
+|-- app/
+|   |-- agent/
+|   |   |-- tools/
+|   |   |-- agent.py
+|   |   |-- core.py
+|   |   |-- planner.py
+|   |   |-- approval.py
+|   |   |-- audit.py
+|   |   |-- memory.py
+|   |
+|   |-- analytics/
+|   |-- document_analyzer/
+|   |-- guards/
+|   |-- ingestion/
+|   |-- ml/
+|   |-- nlp/
+|   |-- rag/
+|   |   |-- api/
+|   |   |-- bm25.py
+|   |   |-- chunker.py
+|   |   |-- embeddings.py
+|   |   |-- hybrid_search.py
+|   |   |-- pipeline.py
+|   |   |-- reranker.py
+|   |   |-- vector_store.py
+|   |
+|   |-- services/
+|   |-- config.py
+|   |-- database.py
+|   |-- main.py
+|
+|-- frontend/
+|   |-- index.html
+|   |-- style.css
+|   |-- script.js
+|
+|-- tests/
+|-- data/
+|-- models/
+|-- notebooks/
+|-- docs/
+|   |-- presentation/
+|
+|-- demo/
+|   |-- enterprise_ai_platform_demo.mp4
+|
+|-- requirements.txt
+|-- README.md
+|-- .env.example
+|-- .gitignore
 ```
-
----
 
 ## Installation and Setup
 
 ### Prerequisites
 
-- Python 3.11+
-- PostgreSQL
-- Git
-- VS Code (recommended)
+- Python 3.11 or later.
+- PostgreSQL.
+- Git.
+- VS Code (recommended).
 
 ### 1. Clone the Repository
 
-```bash
-git clone <your-repository-url>
+```powershell
+git clone https://github.com/boobalans-yoho/enterprise_ai_platform.git
 cd enterprise_ai_platform
 ```
 
 ### 2. Create a Virtual Environment
 
-Windows PowerShell:
-
 ```powershell
 python -m venv .venv
 ```
 
-### 3. Activate the Virtual Environment
+### 3. Activate the Environment
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
@@ -229,11 +210,17 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
 python -m pip install -r requirements.txt
 ```
 
-### 5. Configure Environment
+### 5. Configure Environment Variables
 
-Configure the PostgreSQL connection and LLM provider credentials using the project's configuration settings.
+Create a local `.env` file using `.env.example` as a reference.
 
-Keep API keys and database credentials in environment variables. Do not commit secrets or `.env` files to GitHub.
+```powershell
+Copy-Item .env.example .env
+```
+
+Update the local configuration with your PostgreSQL connection details and OpenRouter API key.
+
+**Security:** Never commit `.env` or real API keys to GitHub.
 
 ### 6. Start the Backend
 
@@ -241,29 +228,21 @@ Keep API keys and database credentials in environment variables. Do not commit s
 python -m uvicorn app.main:app --reload
 ```
 
-Backend URL:
-
-http://127.0.0.1:8000
+Backend: http://127.0.0.1:8000
 
 ### 7. Open API Documentation
 
-http://127.0.0.1:8000/docs
+Swagger UI: http://127.0.0.1:8000/docs
 
 ### 8. Start the Frontend
 
 Open another PowerShell terminal:
 
 ```powershell
-cd C:\Users\Yoho_Lap_44\Desktop\enterprise_ai_platform
-
 python -m http.server 5500 --directory frontend
 ```
 
-Frontend URL:
-
-http://127.0.0.1:5500
-
----
+Frontend: http://127.0.0.1:5500
 
 ## API Endpoints
 
@@ -272,7 +251,7 @@ http://127.0.0.1:5500
 | GET | `/` | Application information |
 | GET | `/health` | Backend and database health |
 | POST | `/documents/upload` | Upload and index documents |
-| GET | `/search/` | Search enterprise knowledge |
+| GET | `/search/` | Enterprise knowledge search |
 | POST | `/chat/` | AI assistant interaction |
 | POST | `/agent/run` | Execute an AI agent task |
 | GET | `/agent/status` | Agent readiness status |
@@ -280,13 +259,9 @@ http://127.0.0.1:5500
 | GET | `/analytics/overview` | Platform analytics |
 | GET | `/predict/status` | Prediction service status |
 
-Refer to Swagger documentation for request schemas and complete API details.
-
----
+Refer to Swagger UI for request schemas and complete API details.
 
 ## Testing and Code Coverage
-
-The project uses Pytest and pytest-cov for automated testing.
 
 Run the complete test suite:
 
@@ -304,40 +279,37 @@ python -m pytest tests -q --cov=app --cov-report=term-missing
 
 | Metric | Result |
 |---|---:|
-| Total tests passed | 860 |
-| Statements covered | 2,146 |
-| Missed statements | 0 |
-| Code coverage | 100% |
+| Tests passed | 860 |
+| Application source coverage | 100% |
 | Test warnings | 1 non-failing NumPy warning |
 
-**Verified result:** 860 tests passed with 100% statement coverage across the active application source files.
-
----
+These are the project's previously recorded test results. Run the commands above to reproduce them in your environment.
 
 ## Security and Reliability
 
-- Input validation using Pydantic.
+- Input validation.
 - Input and output guardrails.
-- Personally Identifiable Information (PII) protection.
+- PII protection.
 - Budget guard mechanisms.
 - Duplicate document upload prevention.
 - Database transaction handling.
 - Persistent document and conversation storage.
-- Controlled knowledge-based agent execution.
+- Controlled AI agent execution.
+- API credentials kept outside source control.
 
----
+## Demo and Presentation
+
+- **Project demonstration video:** [Watch / access the demo](demo/enterprise_ai_platform_demo.mp4)
+- **Project presentation:** [Open the PowerPoint presentation](docs/presentation/Enterprise_AI_Customer_Intelligence_Platform_Presentation.pptx)
 
 ## Future Enhancements
 
 - Role-based access control.
 - Multi-user authentication.
-- Advanced agent tool orchestration.
-- Real-time analytics and monitoring.
+- Advanced agent orchestration.
 - Cloud deployment.
-- Automated document evaluation.
+- Real-time analytics and monitoring.
 - Expanded enterprise integrations.
-
----
 
 ## Project Status
 
@@ -346,19 +318,20 @@ python -m pytest tests -q --cov=app --cov-report=term-missing
 - Backend implementation completed.
 - Frontend dashboard implemented.
 - RAG pipeline integrated.
-- AI assistant and knowledge-based agent implemented.
+- AI assistant and agent workflows implemented.
 - PostgreSQL integration completed.
-- Automated test suite: 860 passed.
-- Active application source code coverage: 100%.
+- Automated test suite previously recorded: 860 passed.
+- Previously recorded application source coverage: 100%.
 
----
+The application is currently demonstrated through a locally running backend and frontend. Cloud deployment is a future enhancement.
 
 ## Author
 
 **Enterprise AI Customer Intelligence & Operations Platform**
 
-A Python-based enterprise AI application developed to demonstrate intelligent document processing, retrieval-augmented generation, AI agent workflows, machine learning, NLP, and business analytics.
+A Python-based enterprise AI project demonstrating document intelligence, retrieval-augmented generation, AI agent workflows, machine learning, NLP, and business analytics.
 
 ---
 
 *Built with Python, FastAPI, PostgreSQL, RAG, Machine Learning, NLP, and AI.*
+
