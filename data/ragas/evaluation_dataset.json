@@ -1,0 +1,177 @@
+[
+  {
+    "question": "Which customer has ticket TICKET-2001 for a delivery delay?",
+    "ground_truth": "CUST-1001",
+    "customer_id": "CUST-1001",
+    "category": "simple",
+    "answerable": true
+  },
+  {
+    "question": "What delivery issue was reported by CUST-1001?",
+    "ground_truth": "The reported issue was delivery delay.",
+    "customer_id": "CUST-1001",
+    "category": "simple",
+    "answerable": true
+  },
+  {
+    "question": "Which ticket belongs to CUST-1001?",
+    "ground_truth": "TICKET-2001",
+    "customer_id": "CUST-1001",
+    "category": "simple",
+    "answerable": true
+  },
+  {
+    "question": "What department and issue are recorded for CUST-1010?",
+    "ground_truth": "Department: Networking. Issue: account login problem.",
+    "customer_id": "CUST-1010",
+    "category": "simple",
+    "answerable": true
+  },
+  {
+    "question": "What are the issue, priority, and status for CUST-1025?",
+    "ground_truth": "Issue: warranty claim. Priority: Low. Status: Resolved.",
+    "customer_id": "CUST-1025",
+    "category": "simple",
+    "answerable": true
+  },
+  {
+    "question": "What department, issue, and status are recorded for CUST-1030?",
+    "ground_truth": "Department: Networking. Issue: account login problem. Status: In Progress.",
+    "customer_id": "CUST-1030",
+    "category": "simple",
+    "answerable": true
+  },
+  {
+    "question": "Which ticket is associated with CUST-1040?",
+    "ground_truth": "TICKET-2040",
+    "customer_id": "CUST-1040",
+    "category": "simple",
+    "answerable": true
+  },
+  {
+    "question": "What issue, department, and resolution are recorded for CUST-1047?",
+    "ground_truth": "Issue: installation issue. Department: Accessories. Resolution: The missing accessory was dispatched separately.",
+    "customer_id": "CUST-1047",
+    "category": "simple",
+    "answerable": true
+  },
+  {
+    "question": "What department, issue, and ticket status are recorded for CUST-1050?",
+    "ground_truth": "Department: Networking. Issue: account login problem. Status: In Progress.",
+    "customer_id": "CUST-1050",
+    "category": "simple",
+    "answerable": true
+  },
+  {
+    "question": "What issue, department, and ticket status are recorded for CUST-1060?",
+    "ground_truth": "Issue: account login problem. Department: Networking. Status: Pending.",
+    "customer_id": "CUST-1060",
+    "category": "simple",
+    "answerable": true
+  },
+  {
+    "question": "Which customer has ticket TICKET-2020?",
+    "ground_truth": "CUST-1020",
+    "customer_id": "CUST-1020",
+    "category": "simple",
+    "answerable": true
+  },
+  {
+    "question": "What issue, ticket, and resolution are recorded for CUST-1005?",
+    "ground_truth": "Issue: warranty claim. Ticket: TICKET-2005. Resolution: The warranty claim was reviewed and approved.",
+    "customer_id": "CUST-1005",
+    "category": "simple",
+    "answerable": true
+  },
+  {
+    "question": "What issue did CUST-1015 report and what was its resolution?",
+    "ground_truth": "Issue: warranty claim. Resolution: The warranty claim was reviewed and approved.",
+    "customer_id": "CUST-1015",
+    "category": "multi",
+    "answerable": true
+  },
+  {
+    "question": "What are the ticket ID, issue, and status for CUST-1020?",
+    "ground_truth": "Ticket: TICKET-2020. Issue: account login problem. Status: Pending.",
+    "customer_id": "CUST-1020",
+    "category": "multi",
+    "answerable": true
+  },
+  {
+    "question": "What are the issue, priority, and ticket status for CUST-1035?",
+    "ground_truth": "Issue: warranty claim. Priority: High. Status: Escalated.",
+    "customer_id": "CUST-1035",
+    "category": "multi",
+    "answerable": true
+  },
+  {
+    "question": "What problem and satisfaction rating are recorded for CUST-1045?",
+    "ground_truth": "Issue: warranty claim. Satisfaction rating: 3 out of 5.",
+    "customer_id": "CUST-1045",
+    "category": "multi",
+    "answerable": true
+  },
+  {
+    "question": "What purchase and support information is available for CUST-1055?",
+    "ground_truth": "Purchase value: INR 42375. Department: Computers. Issue: warranty claim. Priority: High. Status: Escalated. Resolution: The warranty claim was reviewed and approved.",
+    "customer_id": "CUST-1055",
+    "category": "multi",
+    "answerable": true
+  },
+  {
+    "question": "Describe the issue, resolution, and department for CUST-1060.",
+    "ground_truth": "Issue: account login problem. Resolution: The order details were corrected by customer support. Department: Networking.",
+    "customer_id": "CUST-1060",
+    "category": "multi",
+    "answerable": true
+  },
+  {
+    "question": "What is the recorded purchase value for CUST-1001?",
+    "ground_truth": "INR 3225",
+    "customer_id": "CUST-1001",
+    "category": "table_csv",
+    "answerable": true
+  },
+  {
+    "question": "What is the ticket priority for CUST-1025?",
+    "ground_truth": "Low",
+    "customer_id": "CUST-1025",
+    "category": "table_csv",
+    "answerable": true
+  },
+  {
+    "question": "What is the satisfaction score for CUST-1047?",
+    "ground_truth": "5 out of 5",
+    "customer_id": "CUST-1047",
+    "category": "table_csv",
+    "answerable": true
+  },
+  {
+    "question": "Which department handles the ticket for CUST-1050?",
+    "ground_truth": "Networking",
+    "customer_id": "CUST-1050",
+    "category": "table_csv",
+    "answerable": true
+  },
+  {
+    "question": "What is the passport number of CUST-1001?",
+    "ground_truth": "",
+    "customer_id": null,
+    "category": "unanswerable",
+    "answerable": false
+  },
+  {
+    "question": "What is the bank account number of CUST-1025?",
+    "ground_truth": "",
+    "customer_id": null,
+    "category": "unanswerable",
+    "answerable": false
+  },
+  {
+    "question": "What is the home address of CUST-1060?",
+    "ground_truth": "",
+    "customer_id": null,
+    "category": "unanswerable",
+    "answerable": false
+  }
+]

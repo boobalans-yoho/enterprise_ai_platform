@@ -1,0 +1,13 @@
+{
+    "models": {
+        "Logistic Regression": {
+            "accuracy": 0.9,
+            "f1_score": 0.88
+        },
+        "Random Forest": {
+            "accuracy": 0.95,
+            "f1_score": 0.93
+        }
+    },
+    "model_count": 2
+}

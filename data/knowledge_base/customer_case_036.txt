@@ -1,0 +1,36 @@
+ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT
+
+Document Number: 36
+Customer ID: CUST-1036
+Support Ticket ID: TICKET-2036
+
+Customer Information:
+Customer is registered under customer reference CUST-1036.
+Customer department/product category: Mobile Devices.
+Customer purchase value: INR 28600.
+Customer satisfaction rating: 3 out of 5.
+
+Support Case:
+Ticket reference: TICKET-2036.
+Reported issue: product replacement.
+Ticket priority: Critical.
+Current ticket status: Pending.
+
+Resolution and Action:
+The customer received troubleshooting instructions.
+
+Customer Service Notes:
+The support team recorded the issue under ticket TICKET-2036.
+The case belongs to the Mobile Devices category.
+The reported issue was product replacement.
+The latest recorded resolution is: The customer received troubleshooting instructions.
+
+Knowledge Base Summary:
+This document describes a unique customer support case.
+Customer reference: CUST-1036.
+Ticket reference: TICKET-2036.
+Product category: Mobile Devices.
+Issue category: product replacement.
+Ticket status: Pending.
+Purchase amount: INR 28600.
+Satisfaction score: 3/5.

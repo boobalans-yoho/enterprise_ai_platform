@@ -1,0 +1,36 @@
+ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT
+
+Document Number: 4
+Customer ID: CUST-1004
+Support Ticket ID: TICKET-2004
+
+Customer Information:
+Customer is registered under customer reference CUST-1004.
+Customer department/product category: Furniture.
+Customer purchase value: INR 5400.
+Customer satisfaction rating: 4 out of 5.
+
+Support Case:
+Ticket reference: TICKET-2004.
+Reported issue: refund request.
+Ticket priority: Critical.
+Current ticket status: Pending.
+
+Resolution and Action:
+The technical team resolved the reported issue.
+
+Customer Service Notes:
+The support team recorded the issue under ticket TICKET-2004.
+The case belongs to the Furniture category.
+The reported issue was refund request.
+The latest recorded resolution is: The technical team resolved the reported issue.
+
+Knowledge Base Summary:
+This document describes a unique customer support case.
+Customer reference: CUST-1004.
+Ticket reference: TICKET-2004.
+Product category: Furniture.
+Issue category: refund request.
+Ticket status: Pending.
+Purchase amount: INR 5400.
+Satisfaction score: 4/5.

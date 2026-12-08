@@ -1,0 +1,36 @@
+ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT
+
+Document Number: 25
+Customer ID: CUST-1025
+Support Ticket ID: TICKET-2025
+
+Customer Information:
+Customer is registered under customer reference CUST-1025.
+Customer department/product category: Computers.
+Customer purchase value: INR 20625.
+Customer satisfaction rating: 4 out of 5.
+
+Support Case:
+Ticket reference: TICKET-2025.
+Reported issue: warranty claim.
+Ticket priority: Low.
+Current ticket status: Resolved.
+
+Resolution and Action:
+The warranty claim was reviewed and approved.
+
+Customer Service Notes:
+The support team recorded the issue under ticket TICKET-2025.
+The case belongs to the Computers category.
+The reported issue was warranty claim.
+The latest recorded resolution is: The warranty claim was reviewed and approved.
+
+Knowledge Base Summary:
+This document describes a unique customer support case.
+Customer reference: CUST-1025.
+Ticket reference: TICKET-2025.
+Product category: Computers.
+Issue category: warranty claim.
+Ticket status: Resolved.
+Purchase amount: INR 20625.
+Satisfaction score: 4/5.

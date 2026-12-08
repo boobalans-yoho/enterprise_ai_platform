@@ -1,0 +1,680 @@
+{
+  "chunk_size": 1000,
+  "chunk_overlap": 150,
+  "documents": [
+    {
+      "file_name": "customer_case_001.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 1\nCustomer ID: CUST-1001\nSupport Ticket ID: TICKET-2001\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1001.\nCustomer department/product category: Electronics.\nCustomer purchase value: INR 3225.\nCustomer satisfaction rating: 4 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2001.\nReported issue: delivery delay.\nTicket priority: Low.\nCurrent ticket status: Resolved.\n\nResolution and Action:\nThe support team arranged priority delivery.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2001.\nThe case belongs to the Electronics category.\nThe reported issue was delivery delay.\nThe latest recorded resolution is: The support team arranged priority delivery.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1001.\nTicket reference: TICKET-2001.\nProduct category: Electronics.\nIssue category: delivery delay.\nTicket status: Resolved.\nPurchase amount: INR 3225.\nSatisfaction score: 4/5.",
+      "metadata": {
+        "source": "customer_case_001.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_001.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_002.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 2\nCustomer ID: CUST-1002\nSupport Ticket ID: TICKET-2002\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1002.\nCustomer department/product category: Home Appliances.\nCustomer purchase value: INR 3950.\nCustomer satisfaction rating: 5 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2002.\nReported issue: damaged product.\nTicket priority: Medium.\nCurrent ticket status: In Progress.\n\nResolution and Action:\nA replacement request was approved after inspection.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2002.\nThe case belongs to the Home Appliances category.\nThe reported issue was damaged product.\nThe latest recorded resolution is: A replacement request was approved after inspection.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1002.\nTicket reference: TICKET-2002.\nProduct category: Home Appliances.\nIssue category: damaged product.\nTicket status: In Progress.\nPurchase amount: INR 3950.\nSatisfaction score: 5/5.",
+      "metadata": {
+        "source": "customer_case_002.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_002.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_003.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 3\nCustomer ID: CUST-1003\nSupport Ticket ID: TICKET-2003\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1003.\nCustomer department/product category: Fashion.\nCustomer purchase value: INR 4675.\nCustomer satisfaction rating: 3 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2003.\nReported issue: payment failure.\nTicket priority: High.\nCurrent ticket status: Escalated.\n\nResolution and Action:\nThe refund was initiated and confirmation was sent.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2003.\nThe case belongs to the Fashion category.\nThe reported issue was payment failure.\nThe latest recorded resolution is: The refund was initiated and confirmation was sent.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1003.\nTicket reference: TICKET-2003.\nProduct category: Fashion.\nIssue category: payment failure.\nTicket status: Escalated.\nPurchase amount: INR 4675.\nSatisfaction score: 3/5.",
+      "metadata": {
+        "source": "customer_case_003.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_003.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_004.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 4\nCustomer ID: CUST-1004\nSupport Ticket ID: TICKET-2004\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1004.\nCustomer department/product category: Furniture.\nCustomer purchase value: INR 5400.\nCustomer satisfaction rating: 4 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2004.\nReported issue: refund request.\nTicket priority: Critical.\nCurrent ticket status: Pending.\n\nResolution and Action:\nThe technical team resolved the reported issue.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2004.\nThe case belongs to the Furniture category.\nThe reported issue was refund request.\nThe latest recorded resolution is: The technical team resolved the reported issue.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1004.\nTicket reference: TICKET-2004.\nProduct category: Furniture.\nIssue category: refund request.\nTicket status: Pending.\nPurchase amount: INR 5400.\nSatisfaction score: 4/5.",
+      "metadata": {
+        "source": "customer_case_004.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_004.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_005.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 5\nCustomer ID: CUST-1005\nSupport Ticket ID: TICKET-2005\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1005.\nCustomer department/product category: Computers.\nCustomer purchase value: INR 6125.\nCustomer satisfaction rating: 5 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2005.\nReported issue: warranty claim.\nTicket priority: Low.\nCurrent ticket status: Resolved.\n\nResolution and Action:\nThe warranty claim was reviewed and approved.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2005.\nThe case belongs to the Computers category.\nThe reported issue was warranty claim.\nThe latest recorded resolution is: The warranty claim was reviewed and approved.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1005.\nTicket reference: TICKET-2005.\nProduct category: Computers.\nIssue category: warranty claim.\nTicket status: Resolved.\nPurchase amount: INR 6125.\nSatisfaction score: 5/5.",
+      "metadata": {
+        "source": "customer_case_005.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_005.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_006.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 6\nCustomer ID: CUST-1006\nSupport Ticket ID: TICKET-2006\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1006.\nCustomer department/product category: Mobile Devices.\nCustomer purchase value: INR 6850.\nCustomer satisfaction rating: 3 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2006.\nReported issue: product replacement.\nTicket priority: Medium.\nCurrent ticket status: In Progress.\n\nResolution and Action:\nThe customer received troubleshooting instructions.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2006.\nThe case belongs to the Mobile Devices category.\nThe reported issue was product replacement.\nThe latest recorded resolution is: The customer received troubleshooting instructions.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1006.\nTicket reference: TICKET-2006.\nProduct category: Mobile Devices.\nIssue category: product replacement.\nTicket status: In Progress.\nPurchase amount: INR 6850.\nSatisfaction score: 3/5.",
+      "metadata": {
+        "source": "customer_case_006.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_006.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_007.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 7\nCustomer ID: CUST-1007\nSupport Ticket ID: TICKET-2007\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1007.\nCustomer department/product category: Accessories.\nCustomer purchase value: INR 7575.\nCustomer satisfaction rating: 4 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2007.\nReported issue: installation issue.\nTicket priority: High.\nCurrent ticket status: Escalated.\n\nResolution and Action:\nThe missing accessory was dispatched separately.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2007.\nThe case belongs to the Accessories category.\nThe reported issue was installation issue.\nThe latest recorded resolution is: The missing accessory was dispatched separately.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1007.\nTicket reference: TICKET-2007.\nProduct category: Accessories.\nIssue category: installation issue.\nTicket status: Escalated.\nPurchase amount: INR 7575.\nSatisfaction score: 4/5.",
+      "metadata": {
+        "source": "customer_case_007.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_007.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_008.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 8\nCustomer ID: CUST-1008\nSupport Ticket ID: TICKET-2008\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1008.\nCustomer department/product category: Kitchen Appliances.\nCustomer purchase value: INR 8300.\nCustomer satisfaction rating: 5 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2008.\nReported issue: incorrect item delivered.\nTicket priority: Critical.\nCurrent ticket status: Pending.\n\nResolution and Action:\nThe payment issue was escalated to the billing team.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2008.\nThe case belongs to the Kitchen Appliances category.\nThe reported issue was incorrect item delivered.\nThe latest recorded resolution is: The payment issue was escalated to the billing team.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1008.\nTicket reference: TICKET-2008.\nProduct category: Kitchen Appliances.\nIssue category: incorrect item delivered.\nTicket status: Pending.\nPurchase amount: INR 8300.\nSatisfaction score: 5/5.",
+      "metadata": {
+        "source": "customer_case_008.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_008.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_009.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 9\nCustomer ID: CUST-1009\nSupport Ticket ID: TICKET-2009\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1009.\nCustomer department/product category: Gaming.\nCustomer purchase value: INR 9025.\nCustomer satisfaction rating: 3 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2009.\nReported issue: missing accessory.\nTicket priority: Low.\nCurrent ticket status: Resolved.\n\nResolution and Action:\nThe service team scheduled a follow-up appointment.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2009.\nThe case belongs to the Gaming category.\nThe reported issue was missing accessory.\nThe latest recorded resolution is: The service team scheduled a follow-up appointment.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1009.\nTicket reference: TICKET-2009.\nProduct category: Gaming.\nIssue category: missing accessory.\nTicket status: Resolved.\nPurchase amount: INR 9025.\nSatisfaction score: 3/5.",
+      "metadata": {
+        "source": "customer_case_009.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_009.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_010.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 10\nCustomer ID: CUST-1010\nSupport Ticket ID: TICKET-2010\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1010.\nCustomer department/product category: Networking.\nCustomer purchase value: INR 9750.\nCustomer satisfaction rating: 4 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2010.\nReported issue: account login problem.\nTicket priority: Medium.\nCurrent ticket status: In Progress.\n\nResolution and Action:\nThe order details were corrected by customer support.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2010.\nThe case belongs to the Networking category.\nThe reported issue was account login problem.\nThe latest recorded resolution is: The order details were corrected by customer support.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1010.\nTicket reference: TICKET-2010.\nProduct category: Networking.\nIssue category: account login problem.\nTicket status: In Progress.\nPurchase amount: INR 9750.\nSatisfaction score: 4/5.",
+      "metadata": {
+        "source": "customer_case_010.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_010.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_011.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 11\nCustomer ID: CUST-1011\nSupport Ticket ID: TICKET-2011\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1011.\nCustomer department/product category: Electronics.\nCustomer purchase value: INR 10475.\nCustomer satisfaction rating: 5 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2011.\nReported issue: delivery delay.\nTicket priority: High.\nCurrent ticket status: Escalated.\n\nResolution and Action:\nThe support team arranged priority delivery.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2011.\nThe case belongs to the Electronics category.\nThe reported issue was delivery delay.\nThe latest recorded resolution is: The support team arranged priority delivery.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1011.\nTicket reference: TICKET-2011.\nProduct category: Electronics.\nIssue category: delivery delay.\nTicket status: Escalated.\nPurchase amount: INR 10475.\nSatisfaction score: 5/5.",
+      "metadata": {
+        "source": "customer_case_011.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_011.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_012.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 12\nCustomer ID: CUST-1012\nSupport Ticket ID: TICKET-2012\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1012.\nCustomer department/product category: Home Appliances.\nCustomer purchase value: INR 11200.\nCustomer satisfaction rating: 3 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2012.\nReported issue: damaged product.\nTicket priority: Critical.\nCurrent ticket status: Pending.\n\nResolution and Action:\nA replacement request was approved after inspection.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2012.\nThe case belongs to the Home Appliances category.\nThe reported issue was damaged product.\nThe latest recorded resolution is: A replacement request was approved after inspection.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1012.\nTicket reference: TICKET-2012.\nProduct category: Home Appliances.\nIssue category: damaged product.\nTicket status: Pending.\nPurchase amount: INR 11200.\nSatisfaction score: 3/5.",
+      "metadata": {
+        "source": "customer_case_012.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_012.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_013.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 13\nCustomer ID: CUST-1013\nSupport Ticket ID: TICKET-2013\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1013.\nCustomer department/product category: Fashion.\nCustomer purchase value: INR 11925.\nCustomer satisfaction rating: 4 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2013.\nReported issue: payment failure.\nTicket priority: Low.\nCurrent ticket status: Resolved.\n\nResolution and Action:\nThe refund was initiated and confirmation was sent.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2013.\nThe case belongs to the Fashion category.\nThe reported issue was payment failure.\nThe latest recorded resolution is: The refund was initiated and confirmation was sent.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1013.\nTicket reference: TICKET-2013.\nProduct category: Fashion.\nIssue category: payment failure.\nTicket status: Resolved.\nPurchase amount: INR 11925.\nSatisfaction score: 4/5.",
+      "metadata": {
+        "source": "customer_case_013.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_013.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_014.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 14\nCustomer ID: CUST-1014\nSupport Ticket ID: TICKET-2014\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1014.\nCustomer department/product category: Furniture.\nCustomer purchase value: INR 12650.\nCustomer satisfaction rating: 5 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2014.\nReported issue: refund request.\nTicket priority: Medium.\nCurrent ticket status: In Progress.\n\nResolution and Action:\nThe technical team resolved the reported issue.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2014.\nThe case belongs to the Furniture category.\nThe reported issue was refund request.\nThe latest recorded resolution is: The technical team resolved the reported issue.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1014.\nTicket reference: TICKET-2014.\nProduct category: Furniture.\nIssue category: refund request.\nTicket status: In Progress.\nPurchase amount: INR 12650.\nSatisfaction score: 5/5.",
+      "metadata": {
+        "source": "customer_case_014.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_014.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_015.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 15\nCustomer ID: CUST-1015\nSupport Ticket ID: TICKET-2015\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1015.\nCustomer department/product category: Computers.\nCustomer purchase value: INR 13375.\nCustomer satisfaction rating: 3 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2015.\nReported issue: warranty claim.\nTicket priority: High.\nCurrent ticket status: Escalated.\n\nResolution and Action:\nThe warranty claim was reviewed and approved.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2015.\nThe case belongs to the Computers category.\nThe reported issue was warranty claim.\nThe latest recorded resolution is: The warranty claim was reviewed and approved.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1015.\nTicket reference: TICKET-2015.\nProduct category: Computers.\nIssue category: warranty claim.\nTicket status: Escalated.\nPurchase amount: INR 13375.\nSatisfaction score: 3/5.",
+      "metadata": {
+        "source": "customer_case_015.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_015.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_016.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 16\nCustomer ID: CUST-1016\nSupport Ticket ID: TICKET-2016\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1016.\nCustomer department/product category: Mobile Devices.\nCustomer purchase value: INR 14100.\nCustomer satisfaction rating: 4 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2016.\nReported issue: product replacement.\nTicket priority: Critical.\nCurrent ticket status: Pending.\n\nResolution and Action:\nThe customer received troubleshooting instructions.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2016.\nThe case belongs to the Mobile Devices category.\nThe reported issue was product replacement.\nThe latest recorded resolution is: The customer received troubleshooting instructions.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1016.\nTicket reference: TICKET-2016.\nProduct category: Mobile Devices.\nIssue category: product replacement.\nTicket status: Pending.\nPurchase amount: INR 14100.\nSatisfaction score: 4/5.",
+      "metadata": {
+        "source": "customer_case_016.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_016.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_017.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 17\nCustomer ID: CUST-1017\nSupport Ticket ID: TICKET-2017\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1017.\nCustomer department/product category: Accessories.\nCustomer purchase value: INR 14825.\nCustomer satisfaction rating: 5 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2017.\nReported issue: installation issue.\nTicket priority: Low.\nCurrent ticket status: Resolved.\n\nResolution and Action:\nThe missing accessory was dispatched separately.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2017.\nThe case belongs to the Accessories category.\nThe reported issue was installation issue.\nThe latest recorded resolution is: The missing accessory was dispatched separately.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1017.\nTicket reference: TICKET-2017.\nProduct category: Accessories.\nIssue category: installation issue.\nTicket status: Resolved.\nPurchase amount: INR 14825.\nSatisfaction score: 5/5.",
+      "metadata": {
+        "source": "customer_case_017.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_017.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_018.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 18\nCustomer ID: CUST-1018\nSupport Ticket ID: TICKET-2018\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1018.\nCustomer department/product category: Kitchen Appliances.\nCustomer purchase value: INR 15550.\nCustomer satisfaction rating: 3 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2018.\nReported issue: incorrect item delivered.\nTicket priority: Medium.\nCurrent ticket status: In Progress.\n\nResolution and Action:\nThe payment issue was escalated to the billing team.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2018.\nThe case belongs to the Kitchen Appliances category.\nThe reported issue was incorrect item delivered.\nThe latest recorded resolution is: The payment issue was escalated to the billing team.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1018.\nTicket reference: TICKET-2018.\nProduct category: Kitchen Appliances.\nIssue category: incorrect item delivered.\nTicket status: In Progress.\nPurchase amount: INR 15550.\nSatisfaction score: 3/5.",
+      "metadata": {
+        "source": "customer_case_018.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_018.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_019.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 19\nCustomer ID: CUST-1019\nSupport Ticket ID: TICKET-2019\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1019.\nCustomer department/product category: Gaming.\nCustomer purchase value: INR 16275.\nCustomer satisfaction rating: 4 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2019.\nReported issue: missing accessory.\nTicket priority: High.\nCurrent ticket status: Escalated.\n\nResolution and Action:\nThe service team scheduled a follow-up appointment.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2019.\nThe case belongs to the Gaming category.\nThe reported issue was missing accessory.\nThe latest recorded resolution is: The service team scheduled a follow-up appointment.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1019.\nTicket reference: TICKET-2019.\nProduct category: Gaming.\nIssue category: missing accessory.\nTicket status: Escalated.\nPurchase amount: INR 16275.\nSatisfaction score: 4/5.",
+      "metadata": {
+        "source": "customer_case_019.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_019.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_020.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 20\nCustomer ID: CUST-1020\nSupport Ticket ID: TICKET-2020\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1020.\nCustomer department/product category: Networking.\nCustomer purchase value: INR 17000.\nCustomer satisfaction rating: 5 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2020.\nReported issue: account login problem.\nTicket priority: Critical.\nCurrent ticket status: Pending.\n\nResolution and Action:\nThe order details were corrected by customer support.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2020.\nThe case belongs to the Networking category.\nThe reported issue was account login problem.\nThe latest recorded resolution is: The order details were corrected by customer support.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1020.\nTicket reference: TICKET-2020.\nProduct category: Networking.\nIssue category: account login problem.\nTicket status: Pending.\nPurchase amount: INR 17000.\nSatisfaction score: 5/5.",
+      "metadata": {
+        "source": "customer_case_020.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_020.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_021.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 21\nCustomer ID: CUST-1021\nSupport Ticket ID: TICKET-2021\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1021.\nCustomer department/product category: Electronics.\nCustomer purchase value: INR 17725.\nCustomer satisfaction rating: 3 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2021.\nReported issue: delivery delay.\nTicket priority: Low.\nCurrent ticket status: Resolved.\n\nResolution and Action:\nThe support team arranged priority delivery.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2021.\nThe case belongs to the Electronics category.\nThe reported issue was delivery delay.\nThe latest recorded resolution is: The support team arranged priority delivery.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1021.\nTicket reference: TICKET-2021.\nProduct category: Electronics.\nIssue category: delivery delay.\nTicket status: Resolved.\nPurchase amount: INR 17725.\nSatisfaction score: 3/5.",
+      "metadata": {
+        "source": "customer_case_021.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_021.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_022.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 22\nCustomer ID: CUST-1022\nSupport Ticket ID: TICKET-2022\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1022.\nCustomer department/product category: Home Appliances.\nCustomer purchase value: INR 18450.\nCustomer satisfaction rating: 4 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2022.\nReported issue: damaged product.\nTicket priority: Medium.\nCurrent ticket status: In Progress.\n\nResolution and Action:\nA replacement request was approved after inspection.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2022.\nThe case belongs to the Home Appliances category.\nThe reported issue was damaged product.\nThe latest recorded resolution is: A replacement request was approved after inspection.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1022.\nTicket reference: TICKET-2022.\nProduct category: Home Appliances.\nIssue category: damaged product.\nTicket status: In Progress.\nPurchase amount: INR 18450.\nSatisfaction score: 4/5.",
+      "metadata": {
+        "source": "customer_case_022.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_022.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_023.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 23\nCustomer ID: CUST-1023\nSupport Ticket ID: TICKET-2023\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1023.\nCustomer department/product category: Fashion.\nCustomer purchase value: INR 19175.\nCustomer satisfaction rating: 5 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2023.\nReported issue: payment failure.\nTicket priority: High.\nCurrent ticket status: Escalated.\n\nResolution and Action:\nThe refund was initiated and confirmation was sent.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2023.\nThe case belongs to the Fashion category.\nThe reported issue was payment failure.\nThe latest recorded resolution is: The refund was initiated and confirmation was sent.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1023.\nTicket reference: TICKET-2023.\nProduct category: Fashion.\nIssue category: payment failure.\nTicket status: Escalated.\nPurchase amount: INR 19175.\nSatisfaction score: 5/5.",
+      "metadata": {
+        "source": "customer_case_023.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_023.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_024.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 24\nCustomer ID: CUST-1024\nSupport Ticket ID: TICKET-2024\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1024.\nCustomer department/product category: Furniture.\nCustomer purchase value: INR 19900.\nCustomer satisfaction rating: 3 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2024.\nReported issue: refund request.\nTicket priority: Critical.\nCurrent ticket status: Pending.\n\nResolution and Action:\nThe technical team resolved the reported issue.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2024.\nThe case belongs to the Furniture category.\nThe reported issue was refund request.\nThe latest recorded resolution is: The technical team resolved the reported issue.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1024.\nTicket reference: TICKET-2024.\nProduct category: Furniture.\nIssue category: refund request.\nTicket status: Pending.\nPurchase amount: INR 19900.\nSatisfaction score: 3/5.",
+      "metadata": {
+        "source": "customer_case_024.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_024.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_025.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 25\nCustomer ID: CUST-1025\nSupport Ticket ID: TICKET-2025\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1025.\nCustomer department/product category: Computers.\nCustomer purchase value: INR 20625.\nCustomer satisfaction rating: 4 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2025.\nReported issue: warranty claim.\nTicket priority: Low.\nCurrent ticket status: Resolved.\n\nResolution and Action:\nThe warranty claim was reviewed and approved.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2025.\nThe case belongs to the Computers category.\nThe reported issue was warranty claim.\nThe latest recorded resolution is: The warranty claim was reviewed and approved.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1025.\nTicket reference: TICKET-2025.\nProduct category: Computers.\nIssue category: warranty claim.\nTicket status: Resolved.\nPurchase amount: INR 20625.\nSatisfaction score: 4/5.",
+      "metadata": {
+        "source": "customer_case_025.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_025.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_026.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 26\nCustomer ID: CUST-1026\nSupport Ticket ID: TICKET-2026\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1026.\nCustomer department/product category: Mobile Devices.\nCustomer purchase value: INR 21350.\nCustomer satisfaction rating: 5 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2026.\nReported issue: product replacement.\nTicket priority: Medium.\nCurrent ticket status: In Progress.\n\nResolution and Action:\nThe customer received troubleshooting instructions.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2026.\nThe case belongs to the Mobile Devices category.\nThe reported issue was product replacement.\nThe latest recorded resolution is: The customer received troubleshooting instructions.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1026.\nTicket reference: TICKET-2026.\nProduct category: Mobile Devices.\nIssue category: product replacement.\nTicket status: In Progress.\nPurchase amount: INR 21350.\nSatisfaction score: 5/5.",
+      "metadata": {
+        "source": "customer_case_026.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_026.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_027.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 27\nCustomer ID: CUST-1027\nSupport Ticket ID: TICKET-2027\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1027.\nCustomer department/product category: Accessories.\nCustomer purchase value: INR 22075.\nCustomer satisfaction rating: 3 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2027.\nReported issue: installation issue.\nTicket priority: High.\nCurrent ticket status: Escalated.\n\nResolution and Action:\nThe missing accessory was dispatched separately.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2027.\nThe case belongs to the Accessories category.\nThe reported issue was installation issue.\nThe latest recorded resolution is: The missing accessory was dispatched separately.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1027.\nTicket reference: TICKET-2027.\nProduct category: Accessories.\nIssue category: installation issue.\nTicket status: Escalated.\nPurchase amount: INR 22075.\nSatisfaction score: 3/5.",
+      "metadata": {
+        "source": "customer_case_027.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_027.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_028.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 28\nCustomer ID: CUST-1028\nSupport Ticket ID: TICKET-2028\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1028.\nCustomer department/product category: Kitchen Appliances.\nCustomer purchase value: INR 22800.\nCustomer satisfaction rating: 4 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2028.\nReported issue: incorrect item delivered.\nTicket priority: Critical.\nCurrent ticket status: Pending.\n\nResolution and Action:\nThe payment issue was escalated to the billing team.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2028.\nThe case belongs to the Kitchen Appliances category.\nThe reported issue was incorrect item delivered.\nThe latest recorded resolution is: The payment issue was escalated to the billing team.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1028.\nTicket reference: TICKET-2028.\nProduct category: Kitchen Appliances.\nIssue category: incorrect item delivered.\nTicket status: Pending.\nPurchase amount: INR 22800.\nSatisfaction score: 4/5.",
+      "metadata": {
+        "source": "customer_case_028.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_028.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_029.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 29\nCustomer ID: CUST-1029\nSupport Ticket ID: TICKET-2029\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1029.\nCustomer department/product category: Gaming.\nCustomer purchase value: INR 23525.\nCustomer satisfaction rating: 5 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2029.\nReported issue: missing accessory.\nTicket priority: Low.\nCurrent ticket status: Resolved.\n\nResolution and Action:\nThe service team scheduled a follow-up appointment.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2029.\nThe case belongs to the Gaming category.\nThe reported issue was missing accessory.\nThe latest recorded resolution is: The service team scheduled a follow-up appointment.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1029.\nTicket reference: TICKET-2029.\nProduct category: Gaming.\nIssue category: missing accessory.\nTicket status: Resolved.\nPurchase amount: INR 23525.\nSatisfaction score: 5/5.",
+      "metadata": {
+        "source": "customer_case_029.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_029.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_030.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 30\nCustomer ID: CUST-1030\nSupport Ticket ID: TICKET-2030\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1030.\nCustomer department/product category: Networking.\nCustomer purchase value: INR 24250.\nCustomer satisfaction rating: 3 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2030.\nReported issue: account login problem.\nTicket priority: Medium.\nCurrent ticket status: In Progress.\n\nResolution and Action:\nThe order details were corrected by customer support.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2030.\nThe case belongs to the Networking category.\nThe reported issue was account login problem.\nThe latest recorded resolution is: The order details were corrected by customer support.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1030.\nTicket reference: TICKET-2030.\nProduct category: Networking.\nIssue category: account login problem.\nTicket status: In Progress.\nPurchase amount: INR 24250.\nSatisfaction score: 3/5.",
+      "metadata": {
+        "source": "customer_case_030.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_030.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_031.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 31\nCustomer ID: CUST-1031\nSupport Ticket ID: TICKET-2031\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1031.\nCustomer department/product category: Electronics.\nCustomer purchase value: INR 24975.\nCustomer satisfaction rating: 4 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2031.\nReported issue: delivery delay.\nTicket priority: High.\nCurrent ticket status: Escalated.\n\nResolution and Action:\nThe support team arranged priority delivery.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2031.\nThe case belongs to the Electronics category.\nThe reported issue was delivery delay.\nThe latest recorded resolution is: The support team arranged priority delivery.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1031.\nTicket reference: TICKET-2031.\nProduct category: Electronics.\nIssue category: delivery delay.\nTicket status: Escalated.\nPurchase amount: INR 24975.\nSatisfaction score: 4/5.",
+      "metadata": {
+        "source": "customer_case_031.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_031.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_032.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 32\nCustomer ID: CUST-1032\nSupport Ticket ID: TICKET-2032\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1032.\nCustomer department/product category: Home Appliances.\nCustomer purchase value: INR 25700.\nCustomer satisfaction rating: 5 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2032.\nReported issue: damaged product.\nTicket priority: Critical.\nCurrent ticket status: Pending.\n\nResolution and Action:\nA replacement request was approved after inspection.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2032.\nThe case belongs to the Home Appliances category.\nThe reported issue was damaged product.\nThe latest recorded resolution is: A replacement request was approved after inspection.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1032.\nTicket reference: TICKET-2032.\nProduct category: Home Appliances.\nIssue category: damaged product.\nTicket status: Pending.\nPurchase amount: INR 25700.\nSatisfaction score: 5/5.",
+      "metadata": {
+        "source": "customer_case_032.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_032.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_033.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 33\nCustomer ID: CUST-1033\nSupport Ticket ID: TICKET-2033\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1033.\nCustomer department/product category: Fashion.\nCustomer purchase value: INR 26425.\nCustomer satisfaction rating: 3 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2033.\nReported issue: payment failure.\nTicket priority: Low.\nCurrent ticket status: Resolved.\n\nResolution and Action:\nThe refund was initiated and confirmation was sent.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2033.\nThe case belongs to the Fashion category.\nThe reported issue was payment failure.\nThe latest recorded resolution is: The refund was initiated and confirmation was sent.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1033.\nTicket reference: TICKET-2033.\nProduct category: Fashion.\nIssue category: payment failure.\nTicket status: Resolved.\nPurchase amount: INR 26425.\nSatisfaction score: 3/5.",
+      "metadata": {
+        "source": "customer_case_033.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_033.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_034.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 34\nCustomer ID: CUST-1034\nSupport Ticket ID: TICKET-2034\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1034.\nCustomer department/product category: Furniture.\nCustomer purchase value: INR 27150.\nCustomer satisfaction rating: 4 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2034.\nReported issue: refund request.\nTicket priority: Medium.\nCurrent ticket status: In Progress.\n\nResolution and Action:\nThe technical team resolved the reported issue.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2034.\nThe case belongs to the Furniture category.\nThe reported issue was refund request.\nThe latest recorded resolution is: The technical team resolved the reported issue.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1034.\nTicket reference: TICKET-2034.\nProduct category: Furniture.\nIssue category: refund request.\nTicket status: In Progress.\nPurchase amount: INR 27150.\nSatisfaction score: 4/5.",
+      "metadata": {
+        "source": "customer_case_034.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_034.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_035.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 35\nCustomer ID: CUST-1035\nSupport Ticket ID: TICKET-2035\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1035.\nCustomer department/product category: Computers.\nCustomer purchase value: INR 27875.\nCustomer satisfaction rating: 5 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2035.\nReported issue: warranty claim.\nTicket priority: High.\nCurrent ticket status: Escalated.\n\nResolution and Action:\nThe warranty claim was reviewed and approved.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2035.\nThe case belongs to the Computers category.\nThe reported issue was warranty claim.\nThe latest recorded resolution is: The warranty claim was reviewed and approved.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1035.\nTicket reference: TICKET-2035.\nProduct category: Computers.\nIssue category: warranty claim.\nTicket status: Escalated.\nPurchase amount: INR 27875.\nSatisfaction score: 5/5.",
+      "metadata": {
+        "source": "customer_case_035.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_035.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_036.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 36\nCustomer ID: CUST-1036\nSupport Ticket ID: TICKET-2036\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1036.\nCustomer department/product category: Mobile Devices.\nCustomer purchase value: INR 28600.\nCustomer satisfaction rating: 3 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2036.\nReported issue: product replacement.\nTicket priority: Critical.\nCurrent ticket status: Pending.\n\nResolution and Action:\nThe customer received troubleshooting instructions.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2036.\nThe case belongs to the Mobile Devices category.\nThe reported issue was product replacement.\nThe latest recorded resolution is: The customer received troubleshooting instructions.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1036.\nTicket reference: TICKET-2036.\nProduct category: Mobile Devices.\nIssue category: product replacement.\nTicket status: Pending.\nPurchase amount: INR 28600.\nSatisfaction score: 3/5.",
+      "metadata": {
+        "source": "customer_case_036.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_036.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_037.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 37\nCustomer ID: CUST-1037\nSupport Ticket ID: TICKET-2037\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1037.\nCustomer department/product category: Accessories.\nCustomer purchase value: INR 29325.\nCustomer satisfaction rating: 4 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2037.\nReported issue: installation issue.\nTicket priority: Low.\nCurrent ticket status: Resolved.\n\nResolution and Action:\nThe missing accessory was dispatched separately.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2037.\nThe case belongs to the Accessories category.\nThe reported issue was installation issue.\nThe latest recorded resolution is: The missing accessory was dispatched separately.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1037.\nTicket reference: TICKET-2037.\nProduct category: Accessories.\nIssue category: installation issue.\nTicket status: Resolved.\nPurchase amount: INR 29325.\nSatisfaction score: 4/5.",
+      "metadata": {
+        "source": "customer_case_037.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_037.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_038.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 38\nCustomer ID: CUST-1038\nSupport Ticket ID: TICKET-2038\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1038.\nCustomer department/product category: Kitchen Appliances.\nCustomer purchase value: INR 30050.\nCustomer satisfaction rating: 5 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2038.\nReported issue: incorrect item delivered.\nTicket priority: Medium.\nCurrent ticket status: In Progress.\n\nResolution and Action:\nThe payment issue was escalated to the billing team.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2038.\nThe case belongs to the Kitchen Appliances category.\nThe reported issue was incorrect item delivered.\nThe latest recorded resolution is: The payment issue was escalated to the billing team.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1038.\nTicket reference: TICKET-2038.\nProduct category: Kitchen Appliances.\nIssue category: incorrect item delivered.\nTicket status: In Progress.\nPurchase amount: INR 30050.\nSatisfaction score: 5/5.",
+      "metadata": {
+        "source": "customer_case_038.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_038.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_039.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 39\nCustomer ID: CUST-1039\nSupport Ticket ID: TICKET-2039\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1039.\nCustomer department/product category: Gaming.\nCustomer purchase value: INR 30775.\nCustomer satisfaction rating: 3 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2039.\nReported issue: missing accessory.\nTicket priority: High.\nCurrent ticket status: Escalated.\n\nResolution and Action:\nThe service team scheduled a follow-up appointment.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2039.\nThe case belongs to the Gaming category.\nThe reported issue was missing accessory.\nThe latest recorded resolution is: The service team scheduled a follow-up appointment.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1039.\nTicket reference: TICKET-2039.\nProduct category: Gaming.\nIssue category: missing accessory.\nTicket status: Escalated.\nPurchase amount: INR 30775.\nSatisfaction score: 3/5.",
+      "metadata": {
+        "source": "customer_case_039.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_039.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_040.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 40\nCustomer ID: CUST-1040\nSupport Ticket ID: TICKET-2040\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1040.\nCustomer department/product category: Networking.\nCustomer purchase value: INR 31500.\nCustomer satisfaction rating: 4 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2040.\nReported issue: account login problem.\nTicket priority: Critical.\nCurrent ticket status: Pending.\n\nResolution and Action:\nThe order details were corrected by customer support.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2040.\nThe case belongs to the Networking category.\nThe reported issue was account login problem.\nThe latest recorded resolution is: The order details were corrected by customer support.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1040.\nTicket reference: TICKET-2040.\nProduct category: Networking.\nIssue category: account login problem.\nTicket status: Pending.\nPurchase amount: INR 31500.\nSatisfaction score: 4/5.",
+      "metadata": {
+        "source": "customer_case_040.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_040.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_041.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 41\nCustomer ID: CUST-1041\nSupport Ticket ID: TICKET-2041\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1041.\nCustomer department/product category: Electronics.\nCustomer purchase value: INR 32225.\nCustomer satisfaction rating: 5 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2041.\nReported issue: delivery delay.\nTicket priority: Low.\nCurrent ticket status: Resolved.\n\nResolution and Action:\nThe support team arranged priority delivery.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2041.\nThe case belongs to the Electronics category.\nThe reported issue was delivery delay.\nThe latest recorded resolution is: The support team arranged priority delivery.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1041.\nTicket reference: TICKET-2041.\nProduct category: Electronics.\nIssue category: delivery delay.\nTicket status: Resolved.\nPurchase amount: INR 32225.\nSatisfaction score: 5/5.",
+      "metadata": {
+        "source": "customer_case_041.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_041.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_042.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 42\nCustomer ID: CUST-1042\nSupport Ticket ID: TICKET-2042\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1042.\nCustomer department/product category: Home Appliances.\nCustomer purchase value: INR 32950.\nCustomer satisfaction rating: 3 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2042.\nReported issue: damaged product.\nTicket priority: Medium.\nCurrent ticket status: In Progress.\n\nResolution and Action:\nA replacement request was approved after inspection.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2042.\nThe case belongs to the Home Appliances category.\nThe reported issue was damaged product.\nThe latest recorded resolution is: A replacement request was approved after inspection.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1042.\nTicket reference: TICKET-2042.\nProduct category: Home Appliances.\nIssue category: damaged product.\nTicket status: In Progress.\nPurchase amount: INR 32950.\nSatisfaction score: 3/5.",
+      "metadata": {
+        "source": "customer_case_042.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_042.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_043.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 43\nCustomer ID: CUST-1043\nSupport Ticket ID: TICKET-2043\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1043.\nCustomer department/product category: Fashion.\nCustomer purchase value: INR 33675.\nCustomer satisfaction rating: 4 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2043.\nReported issue: payment failure.\nTicket priority: High.\nCurrent ticket status: Escalated.\n\nResolution and Action:\nThe refund was initiated and confirmation was sent.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2043.\nThe case belongs to the Fashion category.\nThe reported issue was payment failure.\nThe latest recorded resolution is: The refund was initiated and confirmation was sent.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1043.\nTicket reference: TICKET-2043.\nProduct category: Fashion.\nIssue category: payment failure.\nTicket status: Escalated.\nPurchase amount: INR 33675.\nSatisfaction score: 4/5.",
+      "metadata": {
+        "source": "customer_case_043.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_043.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_044.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 44\nCustomer ID: CUST-1044\nSupport Ticket ID: TICKET-2044\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1044.\nCustomer department/product category: Furniture.\nCustomer purchase value: INR 34400.\nCustomer satisfaction rating: 5 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2044.\nReported issue: refund request.\nTicket priority: Critical.\nCurrent ticket status: Pending.\n\nResolution and Action:\nThe technical team resolved the reported issue.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2044.\nThe case belongs to the Furniture category.\nThe reported issue was refund request.\nThe latest recorded resolution is: The technical team resolved the reported issue.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1044.\nTicket reference: TICKET-2044.\nProduct category: Furniture.\nIssue category: refund request.\nTicket status: Pending.\nPurchase amount: INR 34400.\nSatisfaction score: 5/5.",
+      "metadata": {
+        "source": "customer_case_044.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_044.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_045.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 45\nCustomer ID: CUST-1045\nSupport Ticket ID: TICKET-2045\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1045.\nCustomer department/product category: Computers.\nCustomer purchase value: INR 35125.\nCustomer satisfaction rating: 3 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2045.\nReported issue: warranty claim.\nTicket priority: Low.\nCurrent ticket status: Resolved.\n\nResolution and Action:\nThe warranty claim was reviewed and approved.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2045.\nThe case belongs to the Computers category.\nThe reported issue was warranty claim.\nThe latest recorded resolution is: The warranty claim was reviewed and approved.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1045.\nTicket reference: TICKET-2045.\nProduct category: Computers.\nIssue category: warranty claim.\nTicket status: Resolved.\nPurchase amount: INR 35125.\nSatisfaction score: 3/5.",
+      "metadata": {
+        "source": "customer_case_045.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_045.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_046.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 46\nCustomer ID: CUST-1046\nSupport Ticket ID: TICKET-2046\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1046.\nCustomer department/product category: Mobile Devices.\nCustomer purchase value: INR 35850.\nCustomer satisfaction rating: 4 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2046.\nReported issue: product replacement.\nTicket priority: Medium.\nCurrent ticket status: In Progress.\n\nResolution and Action:\nThe customer received troubleshooting instructions.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2046.\nThe case belongs to the Mobile Devices category.\nThe reported issue was product replacement.\nThe latest recorded resolution is: The customer received troubleshooting instructions.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1046.\nTicket reference: TICKET-2046.\nProduct category: Mobile Devices.\nIssue category: product replacement.\nTicket status: In Progress.\nPurchase amount: INR 35850.\nSatisfaction score: 4/5.",
+      "metadata": {
+        "source": "customer_case_046.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_046.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_047.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 47\nCustomer ID: CUST-1047\nSupport Ticket ID: TICKET-2047\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1047.\nCustomer department/product category: Accessories.\nCustomer purchase value: INR 36575.\nCustomer satisfaction rating: 5 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2047.\nReported issue: installation issue.\nTicket priority: High.\nCurrent ticket status: Escalated.\n\nResolution and Action:\nThe missing accessory was dispatched separately.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2047.\nThe case belongs to the Accessories category.\nThe reported issue was installation issue.\nThe latest recorded resolution is: The missing accessory was dispatched separately.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1047.\nTicket reference: TICKET-2047.\nProduct category: Accessories.\nIssue category: installation issue.\nTicket status: Escalated.\nPurchase amount: INR 36575.\nSatisfaction score: 5/5.",
+      "metadata": {
+        "source": "customer_case_047.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_047.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_048.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 48\nCustomer ID: CUST-1048\nSupport Ticket ID: TICKET-2048\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1048.\nCustomer department/product category: Kitchen Appliances.\nCustomer purchase value: INR 37300.\nCustomer satisfaction rating: 3 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2048.\nReported issue: incorrect item delivered.\nTicket priority: Critical.\nCurrent ticket status: Pending.\n\nResolution and Action:\nThe payment issue was escalated to the billing team.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2048.\nThe case belongs to the Kitchen Appliances category.\nThe reported issue was incorrect item delivered.\nThe latest recorded resolution is: The payment issue was escalated to the billing team.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1048.\nTicket reference: TICKET-2048.\nProduct category: Kitchen Appliances.\nIssue category: incorrect item delivered.\nTicket status: Pending.\nPurchase amount: INR 37300.\nSatisfaction score: 3/5.",
+      "metadata": {
+        "source": "customer_case_048.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_048.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_049.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 49\nCustomer ID: CUST-1049\nSupport Ticket ID: TICKET-2049\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1049.\nCustomer department/product category: Gaming.\nCustomer purchase value: INR 38025.\nCustomer satisfaction rating: 4 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2049.\nReported issue: missing accessory.\nTicket priority: Low.\nCurrent ticket status: Resolved.\n\nResolution and Action:\nThe service team scheduled a follow-up appointment.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2049.\nThe case belongs to the Gaming category.\nThe reported issue was missing accessory.\nThe latest recorded resolution is: The service team scheduled a follow-up appointment.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1049.\nTicket reference: TICKET-2049.\nProduct category: Gaming.\nIssue category: missing accessory.\nTicket status: Resolved.\nPurchase amount: INR 38025.\nSatisfaction score: 4/5.",
+      "metadata": {
+        "source": "customer_case_049.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_049.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_050.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 50\nCustomer ID: CUST-1050\nSupport Ticket ID: TICKET-2050\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1050.\nCustomer department/product category: Networking.\nCustomer purchase value: INR 38750.\nCustomer satisfaction rating: 5 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2050.\nReported issue: account login problem.\nTicket priority: Medium.\nCurrent ticket status: In Progress.\n\nResolution and Action:\nThe order details were corrected by customer support.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2050.\nThe case belongs to the Networking category.\nThe reported issue was account login problem.\nThe latest recorded resolution is: The order details were corrected by customer support.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1050.\nTicket reference: TICKET-2050.\nProduct category: Networking.\nIssue category: account login problem.\nTicket status: In Progress.\nPurchase amount: INR 38750.\nSatisfaction score: 5/5.",
+      "metadata": {
+        "source": "customer_case_050.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_050.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_051.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 51\nCustomer ID: CUST-1051\nSupport Ticket ID: TICKET-2051\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1051.\nCustomer department/product category: Electronics.\nCustomer purchase value: INR 39475.\nCustomer satisfaction rating: 3 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2051.\nReported issue: delivery delay.\nTicket priority: High.\nCurrent ticket status: Escalated.\n\nResolution and Action:\nThe support team arranged priority delivery.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2051.\nThe case belongs to the Electronics category.\nThe reported issue was delivery delay.\nThe latest recorded resolution is: The support team arranged priority delivery.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1051.\nTicket reference: TICKET-2051.\nProduct category: Electronics.\nIssue category: delivery delay.\nTicket status: Escalated.\nPurchase amount: INR 39475.\nSatisfaction score: 3/5.",
+      "metadata": {
+        "source": "customer_case_051.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_051.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_052.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 52\nCustomer ID: CUST-1052\nSupport Ticket ID: TICKET-2052\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1052.\nCustomer department/product category: Home Appliances.\nCustomer purchase value: INR 40200.\nCustomer satisfaction rating: 4 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2052.\nReported issue: damaged product.\nTicket priority: Critical.\nCurrent ticket status: Pending.\n\nResolution and Action:\nA replacement request was approved after inspection.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2052.\nThe case belongs to the Home Appliances category.\nThe reported issue was damaged product.\nThe latest recorded resolution is: A replacement request was approved after inspection.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1052.\nTicket reference: TICKET-2052.\nProduct category: Home Appliances.\nIssue category: damaged product.\nTicket status: Pending.\nPurchase amount: INR 40200.\nSatisfaction score: 4/5.",
+      "metadata": {
+        "source": "customer_case_052.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_052.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_053.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 53\nCustomer ID: CUST-1053\nSupport Ticket ID: TICKET-2053\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1053.\nCustomer department/product category: Fashion.\nCustomer purchase value: INR 40925.\nCustomer satisfaction rating: 5 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2053.\nReported issue: payment failure.\nTicket priority: Low.\nCurrent ticket status: Resolved.\n\nResolution and Action:\nThe refund was initiated and confirmation was sent.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2053.\nThe case belongs to the Fashion category.\nThe reported issue was payment failure.\nThe latest recorded resolution is: The refund was initiated and confirmation was sent.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1053.\nTicket reference: TICKET-2053.\nProduct category: Fashion.\nIssue category: payment failure.\nTicket status: Resolved.\nPurchase amount: INR 40925.\nSatisfaction score: 5/5.",
+      "metadata": {
+        "source": "customer_case_053.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_053.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_054.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 54\nCustomer ID: CUST-1054\nSupport Ticket ID: TICKET-2054\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1054.\nCustomer department/product category: Furniture.\nCustomer purchase value: INR 41650.\nCustomer satisfaction rating: 3 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2054.\nReported issue: refund request.\nTicket priority: Medium.\nCurrent ticket status: In Progress.\n\nResolution and Action:\nThe technical team resolved the reported issue.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2054.\nThe case belongs to the Furniture category.\nThe reported issue was refund request.\nThe latest recorded resolution is: The technical team resolved the reported issue.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1054.\nTicket reference: TICKET-2054.\nProduct category: Furniture.\nIssue category: refund request.\nTicket status: In Progress.\nPurchase amount: INR 41650.\nSatisfaction score: 3/5.",
+      "metadata": {
+        "source": "customer_case_054.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_054.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_055.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 55\nCustomer ID: CUST-1055\nSupport Ticket ID: TICKET-2055\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1055.\nCustomer department/product category: Computers.\nCustomer purchase value: INR 42375.\nCustomer satisfaction rating: 4 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2055.\nReported issue: warranty claim.\nTicket priority: High.\nCurrent ticket status: Escalated.\n\nResolution and Action:\nThe warranty claim was reviewed and approved.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2055.\nThe case belongs to the Computers category.\nThe reported issue was warranty claim.\nThe latest recorded resolution is: The warranty claim was reviewed and approved.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1055.\nTicket reference: TICKET-2055.\nProduct category: Computers.\nIssue category: warranty claim.\nTicket status: Escalated.\nPurchase amount: INR 42375.\nSatisfaction score: 4/5.",
+      "metadata": {
+        "source": "customer_case_055.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_055.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_056.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 56\nCustomer ID: CUST-1056\nSupport Ticket ID: TICKET-2056\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1056.\nCustomer department/product category: Mobile Devices.\nCustomer purchase value: INR 43100.\nCustomer satisfaction rating: 5 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2056.\nReported issue: product replacement.\nTicket priority: Critical.\nCurrent ticket status: Pending.\n\nResolution and Action:\nThe customer received troubleshooting instructions.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2056.\nThe case belongs to the Mobile Devices category.\nThe reported issue was product replacement.\nThe latest recorded resolution is: The customer received troubleshooting instructions.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1056.\nTicket reference: TICKET-2056.\nProduct category: Mobile Devices.\nIssue category: product replacement.\nTicket status: Pending.\nPurchase amount: INR 43100.\nSatisfaction score: 5/5.",
+      "metadata": {
+        "source": "customer_case_056.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_056.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_057.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 57\nCustomer ID: CUST-1057\nSupport Ticket ID: TICKET-2057\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1057.\nCustomer department/product category: Accessories.\nCustomer purchase value: INR 43825.\nCustomer satisfaction rating: 3 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2057.\nReported issue: installation issue.\nTicket priority: Low.\nCurrent ticket status: Resolved.\n\nResolution and Action:\nThe missing accessory was dispatched separately.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2057.\nThe case belongs to the Accessories category.\nThe reported issue was installation issue.\nThe latest recorded resolution is: The missing accessory was dispatched separately.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1057.\nTicket reference: TICKET-2057.\nProduct category: Accessories.\nIssue category: installation issue.\nTicket status: Resolved.\nPurchase amount: INR 43825.\nSatisfaction score: 3/5.",
+      "metadata": {
+        "source": "customer_case_057.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_057.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_058.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 58\nCustomer ID: CUST-1058\nSupport Ticket ID: TICKET-2058\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1058.\nCustomer department/product category: Kitchen Appliances.\nCustomer purchase value: INR 44550.\nCustomer satisfaction rating: 4 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2058.\nReported issue: incorrect item delivered.\nTicket priority: Medium.\nCurrent ticket status: In Progress.\n\nResolution and Action:\nThe payment issue was escalated to the billing team.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2058.\nThe case belongs to the Kitchen Appliances category.\nThe reported issue was incorrect item delivered.\nThe latest recorded resolution is: The payment issue was escalated to the billing team.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1058.\nTicket reference: TICKET-2058.\nProduct category: Kitchen Appliances.\nIssue category: incorrect item delivered.\nTicket status: In Progress.\nPurchase amount: INR 44550.\nSatisfaction score: 4/5.",
+      "metadata": {
+        "source": "customer_case_058.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_058.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_059.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 59\nCustomer ID: CUST-1059\nSupport Ticket ID: TICKET-2059\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1059.\nCustomer department/product category: Gaming.\nCustomer purchase value: INR 45275.\nCustomer satisfaction rating: 5 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2059.\nReported issue: missing accessory.\nTicket priority: High.\nCurrent ticket status: Escalated.\n\nResolution and Action:\nThe service team scheduled a follow-up appointment.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2059.\nThe case belongs to the Gaming category.\nThe reported issue was missing accessory.\nThe latest recorded resolution is: The service team scheduled a follow-up appointment.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1059.\nTicket reference: TICKET-2059.\nProduct category: Gaming.\nIssue category: missing accessory.\nTicket status: Escalated.\nPurchase amount: INR 45275.\nSatisfaction score: 5/5.",
+      "metadata": {
+        "source": "customer_case_059.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_059.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_case_060.txt",
+      "file_type": "txt",
+      "content": "ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT\n\nDocument Number: 60\nCustomer ID: CUST-1060\nSupport Ticket ID: TICKET-2060\n\nCustomer Information:\nCustomer is registered under customer reference CUST-1060.\nCustomer department/product category: Networking.\nCustomer purchase value: INR 46000.\nCustomer satisfaction rating: 3 out of 5.\n\nSupport Case:\nTicket reference: TICKET-2060.\nReported issue: account login problem.\nTicket priority: Critical.\nCurrent ticket status: Pending.\n\nResolution and Action:\nThe order details were corrected by customer support.\n\nCustomer Service Notes:\nThe support team recorded the issue under ticket TICKET-2060.\nThe case belongs to the Networking category.\nThe reported issue was account login problem.\nThe latest recorded resolution is: The order details were corrected by customer support.\n\nKnowledge Base Summary:\nThis document describes a unique customer support case.\nCustomer reference: CUST-1060.\nTicket reference: TICKET-2060.\nProduct category: Networking.\nIssue category: account login problem.\nTicket status: Pending.\nPurchase amount: INR 46000.\nSatisfaction score: 3/5.",
+      "metadata": {
+        "source": "customer_case_060.txt",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_060.txt",
+        "file_type": "txt"
+      }
+    },
+    {
+      "file_name": "customer_knowledge_index.csv",
+      "file_type": "csv",
+      "content": " document_id             file_name customer_id   ticket_id         department                    issue      status priority  purchase_value  satisfaction\n           1 customer_case_001.txt   CUST-1001 TICKET-2001        Electronics           delivery delay    Resolved      Low            3225             4\n           2 customer_case_002.txt   CUST-1002 TICKET-2002    Home Appliances          damaged product In Progress   Medium            3950             5\n           3 customer_case_003.txt   CUST-1003 TICKET-2003            Fashion          payment failure   Escalated     High            4675             3\n           4 customer_case_004.txt   CUST-1004 TICKET-2004          Furniture           refund request     Pending Critical            5400             4\n           5 customer_case_005.txt   CUST-1005 TICKET-2005          Computers           warranty claim    Resolved      Low            6125             5\n           6 customer_case_006.txt   CUST-1006 TICKET-2006     Mobile Devices      product replacement In Progress   Medium            6850             3\n           7 customer_case_007.txt   CUST-1007 TICKET-2007        Accessories       installation issue   Escalated     High            7575             4\n           8 customer_case_008.txt   CUST-1008 TICKET-2008 Kitchen Appliances incorrect item delivered     Pending Critical            8300             5\n           9 customer_case_009.txt   CUST-1009 TICKET-2009             Gaming        missing accessory    Resolved      Low            9025             3\n          10 customer_case_010.txt   CUST-1010 TICKET-2010         Networking    account login problem In Progress   Medium            9750             4\n          11 customer_case_011.txt   CUST-1011 TICKET-2011        Electronics           delivery delay   Escalated     High           10475             5\n          12 customer_case_012.txt   CUST-1012 TICKET-2012    Home Appliances          damaged product     Pending Critical           11200             3\n          13 customer_case_013.txt   CUST-1013 TICKET-2013            Fashion          payment failure    Resolved      Low           11925             4\n          14 customer_case_014.txt   CUST-1014 TICKET-2014          Furniture           refund request In Progress   Medium           12650             5\n          15 customer_case_015.txt   CUST-1015 TICKET-2015          Computers           warranty claim   Escalated     High           13375             3\n          16 customer_case_016.txt   CUST-1016 TICKET-2016     Mobile Devices      product replacement     Pending Critical           14100             4\n          17 customer_case_017.txt   CUST-1017 TICKET-2017        Accessories       installation issue    Resolved      Low           14825             5\n          18 customer_case_018.txt   CUST-1018 TICKET-2018 Kitchen Appliances incorrect item delivered In Progress   Medium           15550             3\n          19 customer_case_019.txt   CUST-1019 TICKET-2019             Gaming        missing accessory   Escalated     High           16275             4\n          20 customer_case_020.txt   CUST-1020 TICKET-2020         Networking    account login problem     Pending Critical           17000             5\n          21 customer_case_021.txt   CUST-1021 TICKET-2021        Electronics           delivery delay    Resolved      Low           17725             3\n          22 customer_case_022.txt   CUST-1022 TICKET-2022    Home Appliances          damaged product In Progress   Medium           18450             4\n          23 customer_case_023.txt   CUST-1023 TICKET-2023            Fashion          payment failure   Escalated     High           19175             5\n          24 customer_case_024.txt   CUST-1024 TICKET-2024          Furniture           refund request     Pending Critical           19900             3\n          25 customer_case_025.txt   CUST-1025 TICKET-2025          Computers           warranty claim    Resolved      Low           20625             4\n          26 customer_case_026.txt   CUST-1026 TICKET-2026     Mobile Devices      product replacement In Progress   Medium           21350             5\n          27 customer_case_027.txt   CUST-1027 TICKET-2027        Accessories       installation issue   Escalated     High           22075             3\n          28 customer_case_028.txt   CUST-1028 TICKET-2028 Kitchen Appliances incorrect item delivered     Pending Critical           22800             4\n          29 customer_case_029.txt   CUST-1029 TICKET-2029             Gaming        missing accessory    Resolved      Low           23525             5\n          30 customer_case_030.txt   CUST-1030 TICKET-2030         Networking    account login problem In Progress   Medium           24250             3\n          31 customer_case_031.txt   CUST-1031 TICKET-2031        Electronics           delivery delay   Escalated     High           24975             4\n          32 customer_case_032.txt   CUST-1032 TICKET-2032    Home Appliances          damaged product     Pending Critical           25700             5\n          33 customer_case_033.txt   CUST-1033 TICKET-2033            Fashion          payment failure    Resolved      Low           26425             3\n          34 customer_case_034.txt   CUST-1034 TICKET-2034          Furniture           refund request In Progress   Medium           27150             4\n          35 customer_case_035.txt   CUST-1035 TICKET-2035          Computers           warranty claim   Escalated     High           27875             5\n          36 customer_case_036.txt   CUST-1036 TICKET-2036     Mobile Devices      product replacement     Pending Critical           28600             3\n          37 customer_case_037.txt   CUST-1037 TICKET-2037        Accessories       installation issue    Resolved      Low           29325             4\n          38 customer_case_038.txt   CUST-1038 TICKET-2038 Kitchen Appliances incorrect item delivered In Progress   Medium           30050             5\n          39 customer_case_039.txt   CUST-1039 TICKET-2039             Gaming        missing accessory   Escalated     High           30775             3\n          40 customer_case_040.txt   CUST-1040 TICKET-2040         Networking    account login problem     Pending Critical           31500             4\n          41 customer_case_041.txt   CUST-1041 TICKET-2041        Electronics           delivery delay    Resolved      Low           32225             5\n          42 customer_case_042.txt   CUST-1042 TICKET-2042    Home Appliances          damaged product In Progress   Medium           32950             3\n          43 customer_case_043.txt   CUST-1043 TICKET-2043            Fashion          payment failure   Escalated     High           33675             4\n          44 customer_case_044.txt   CUST-1044 TICKET-2044          Furniture           refund request     Pending Critical           34400             5\n          45 customer_case_045.txt   CUST-1045 TICKET-2045          Computers           warranty claim    Resolved      Low           35125             3\n          46 customer_case_046.txt   CUST-1046 TICKET-2046     Mobile Devices      product replacement In Progress   Medium           35850             4\n          47 customer_case_047.txt   CUST-1047 TICKET-2047        Accessories       installation issue   Escalated     High           36575             5\n          48 customer_case_048.txt   CUST-1048 TICKET-2048 Kitchen Appliances incorrect item delivered     Pending Critical           37300             3\n          49 customer_case_049.txt   CUST-1049 TICKET-2049             Gaming        missing accessory    Resolved      Low           38025             4\n          50 customer_case_050.txt   CUST-1050 TICKET-2050         Networking    account login problem In Progress   Medium           38750             5\n          51 customer_case_051.txt   CUST-1051 TICKET-2051        Electronics           delivery delay   Escalated     High           39475             3\n          52 customer_case_052.txt   CUST-1052 TICKET-2052    Home Appliances          damaged product     Pending Critical           40200             4\n          53 customer_case_053.txt   CUST-1053 TICKET-2053            Fashion          payment failure    Resolved      Low           40925             5\n          54 customer_case_054.txt   CUST-1054 TICKET-2054          Furniture           refund request In Progress   Medium           41650             3\n          55 customer_case_055.txt   CUST-1055 TICKET-2055          Computers           warranty claim   Escalated     High           42375             4\n          56 customer_case_056.txt   CUST-1056 TICKET-2056     Mobile Devices      product replacement     Pending Critical           43100             5\n          57 customer_case_057.txt   CUST-1057 TICKET-2057        Accessories       installation issue    Resolved      Low           43825             3\n          58 customer_case_058.txt   CUST-1058 TICKET-2058 Kitchen Appliances incorrect item delivered In Progress   Medium           44550             4\n          59 customer_case_059.txt   CUST-1059 TICKET-2059             Gaming        missing accessory   Escalated     High           45275             5\n          60 customer_case_060.txt   CUST-1060 TICKET-2060         Networking    account login problem     Pending Critical           46000             3",
+      "metadata": {
+        "source": "customer_knowledge_index.csv",
+        "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_knowledge_index.csv",
+        "file_type": "csv"
+      }
+    }
+  ],
+  "indexed_paths": [
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_025.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_027.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_034.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_052.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_011.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_060.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_047.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_012.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_019.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_050.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_055.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_013.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_053.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_001.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_042.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_057.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_054.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_020.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_026.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_005.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_058.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_030.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_031.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_035.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_036.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_004.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_043.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_006.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_029.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_022.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_024.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_009.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_021.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_040.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_023.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_028.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_010.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_017.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_032.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_016.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_048.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_003.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_056.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_059.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_039.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_037.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_002.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_018.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_008.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_015.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_049.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_knowledge_index.csv",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_033.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_046.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_044.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_051.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_007.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_045.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_038.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_014.txt",
+    "c:\\users\\yoho_lap_44\\desktop\\enterprise_ai_platform\\data\\knowledge_base\\customer_case_041.txt"
+  ],
+  "total_chunks": 128
+}

@@ -1,0 +1,36 @@
+ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT
+
+Document Number: 27
+Customer ID: CUST-1027
+Support Ticket ID: TICKET-2027
+
+Customer Information:
+Customer is registered under customer reference CUST-1027.
+Customer department/product category: Accessories.
+Customer purchase value: INR 22075.
+Customer satisfaction rating: 3 out of 5.
+
+Support Case:
+Ticket reference: TICKET-2027.
+Reported issue: installation issue.
+Ticket priority: High.
+Current ticket status: Escalated.
+
+Resolution and Action:
+The missing accessory was dispatched separately.
+
+Customer Service Notes:
+The support team recorded the issue under ticket TICKET-2027.
+The case belongs to the Accessories category.
+The reported issue was installation issue.
+The latest recorded resolution is: The missing accessory was dispatched separately.
+
+Knowledge Base Summary:
+This document describes a unique customer support case.
+Customer reference: CUST-1027.
+Ticket reference: TICKET-2027.
+Product category: Accessories.
+Issue category: installation issue.
+Ticket status: Escalated.
+Purchase amount: INR 22075.
+Satisfaction score: 3/5.

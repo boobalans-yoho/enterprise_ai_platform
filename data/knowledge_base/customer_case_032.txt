@@ -1,0 +1,36 @@
+ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT
+
+Document Number: 32
+Customer ID: CUST-1032
+Support Ticket ID: TICKET-2032
+
+Customer Information:
+Customer is registered under customer reference CUST-1032.
+Customer department/product category: Home Appliances.
+Customer purchase value: INR 25700.
+Customer satisfaction rating: 5 out of 5.
+
+Support Case:
+Ticket reference: TICKET-2032.
+Reported issue: damaged product.
+Ticket priority: Critical.
+Current ticket status: Pending.
+
+Resolution and Action:
+A replacement request was approved after inspection.
+
+Customer Service Notes:
+The support team recorded the issue under ticket TICKET-2032.
+The case belongs to the Home Appliances category.
+The reported issue was damaged product.
+The latest recorded resolution is: A replacement request was approved after inspection.
+
+Knowledge Base Summary:
+This document describes a unique customer support case.
+Customer reference: CUST-1032.
+Ticket reference: TICKET-2032.
+Product category: Home Appliances.
+Issue category: damaged product.
+Ticket status: Pending.
+Purchase amount: INR 25700.
+Satisfaction score: 5/5.

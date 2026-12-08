@@ -1,0 +1,230 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enterprise AI | Customer Intelligence Platform</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="app-layout">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-mark"><i data-lucide="brain-circuit"></i></div>
+            <div class="brand-copy">
+                <h2>Enterprise<br>AI Platform</h2>
+                <span>INTELLIGENCE · OPERATIONS</span>
+            </div>
+        </div>
+
+        <div class="nav-label">WORKSPACE</div>
+        <nav class="main-nav">
+            <a href="#dashboard" class="nav-item active"><i data-lucide="layout-dashboard"></i><span>Dashboard</span></a>
+            <a href="#documents" class="nav-item"><i data-lucide="files"></i><span>Documents</span></a>
+            <a href="#search" class="nav-item"><i data-lucide="search"></i><span>Knowledge Search</span></a>
+            <a href="#chat" class="nav-item"><i data-lucide="messages-square"></i><span>AI Assistant</span></a>
+            <a href="#agent" class="nav-item"><i data-lucide="bot"></i><span>AI Agent</span></a>
+        </nav>
+
+        <div class="sidebar-spacer"></div>
+        <div class="sidebar-security">
+            <div class="security-icon"><i data-lucide="shield-check"></i></div>
+            <strong>Secure AI Workspace</strong>
+            <small>Enterprise intelligence environment</small>
+            <span class="security-line"></span>
+            <small><i data-lucide="lock-keyhole"></i> Protected platform access</small>
+        </div>
+        <div class="sidebar-profile">
+            <div class="profile-avatar"><i data-lucide="user-round"></i></div>
+            <div><strong>Admin Workspace</strong><small>Platform Administrator</small></div>
+            <i data-lucide="chevron-down"></i>
+        </div>
+        <div class="sidebar-bottom-decoration"></div>
+    </aside>
+
+    <main class="main-content">
+        <header class="topbar">
+            <div class="top-search">
+                <i data-lucide="search"></i>
+                <input id="globalSearch" type="text" placeholder="Search your knowledge base..." aria-label="Search knowledge base">
+                <span>Ctrl K</span>
+            </div>
+            <div class="top-right">
+                <span id="apiStatus" class="api-badge"><i class="status-dot"></i> Connecting...</span>
+                <button class="icon-button" id="notificationButton" title="Platform status"><i data-lucide="bell"></i><span class="notification-dot"></span></button>
+                <div class="top-profile"><div class="top-avatar">AI</div><div><strong>Administrator</strong><small>Workspace</small></div><i data-lucide="chevron-down"></i></div>
+            </div>
+        </header>
+
+        <section id="dashboard" class="section dashboard-section">
+            <div class="hero-banner">
+                <div class="hero-orbit orbit-one"></div>
+                <div class="hero-orbit orbit-two"></div>
+                <div class="hero-globe"></div>
+                <div class="hero-content">
+                    <span class="hero-eyebrow"><i data-lucide="sparkles"></i> ENTERPRISE AI CUSTOMER INTELLIGENCE</span>
+                    <h1>Welcome to your<br><span>Intelligence Workspace.</span></h1>
+                    <p>Turn enterprise knowledge into meaningful insights.<br>Explore documents, ask questions and automate workflows.</p>
+                    <a class="hero-button" href="#search">Explore Knowledge <i data-lucide="arrow-right"></i></a>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-core"><i data-lucide="brain-circuit"></i></div>
+                    <div class="hero-ring ring-a"></div>
+                    <div class="hero-ring ring-b"></div>
+                    <span class="hero-node node-a"><i data-lucide="file-text"></i></span>
+                    <span class="hero-node node-b"><i data-lucide="database"></i></span>
+                    <span class="hero-node node-c"><i data-lucide="bot"></i></span>
+                    <span class="hero-node node-d"><i data-lucide="search"></i></span>
+                </div>
+                <div class="hero-bottom-glow"></div>
+            </div>
+
+            <div class="section-heading overview-heading">
+                <div><span class="section-kicker">YOUR PLATFORM AT A GLANCE</span><h2>Platform Overview</h2><p>Live service health and verified platform information</p></div>
+                <span class="live-label"><i></i> LIVE MONITORING</span>
+            </div>
+
+            <div class="stats-grid">
+                <article class="stat-card stat-purple">
+                    <div class="stat-top"><span>Backend API</span><span class="stat-icon"><i data-lucide="server"></i></span></div>
+                    <h3 id="backendStat">Checking...</h3>
+                    <div class="stat-foot"><span class="mini-indicator"></span> Application service</div>
+                </article>
+                <article class="stat-card stat-orange">
+                    <div class="stat-top"><span>Database</span><span class="stat-icon"><i data-lucide="database"></i></span></div>
+                    <h3 id="databaseStat">Checking...</h3>
+                    <div class="stat-foot"><span class="mini-indicator"></span> PostgreSQL connection</div>
+                </article>
+                <article class="stat-card stat-green">
+                    <div class="stat-top"><span>Knowledge Search</span><span class="stat-icon"><i data-lucide="network"></i></span></div>
+                    <h3 id="searchStat">Ready</h3>
+                    <div class="stat-foot"><span class="mini-indicator"></span> Hybrid retrieval service</div>
+                </article>
+                <article class="stat-card stat-blue">
+                    <div class="stat-top"><span>AI Agent</span><span class="stat-icon"><i data-lucide="bot"></i></span></div>
+                    <h3 id="agentStat">Checking...</h3>
+                    <div class="stat-foot"><span class="mini-indicator"></span> Agent service status</div>
+                </article>
+            </div>
+
+            <div class="analytics-grid">
+                <article class="analytics-card performance-card">
+                    <div class="card-heading">
+                        <div class="heading-icon purple-icon"><i data-lucide="chart-no-axes-combined"></i></div>
+                        <div><h3>Knowledge Base Distribution</h3><p>Uploaded document formats · live database</p></div>
+                        <span class="card-menu">● ● ●</span>
+                    </div>
+                    <div class="chart-container"><canvas id="documentChart"></canvas></div>
+                    <div class="chart-note"><span class="note-dot"></span><span id="documentTotalLabel">Loading document analytics...</span></div>
+                </article>
+
+                <article class="analytics-card agent-card">
+                    <div class="card-heading">
+                        <div class="heading-icon orange-icon"><i data-lucide="workflow"></i></div>
+                        <div><h3>Agent Run Overview</h3><p>Live agent execution status</p></div>
+                        <span class="card-menu">● ● ●</span>
+                    </div>
+                    <div class="chart-container"><canvas id="agentChart"></canvas></div>
+                    <div class="agent-summary"><strong id="agentRunCount">0</strong><span id="agentRunLabel">Loading agent runs...</span></div>
+                    <small class="chart-footnote" id="agentRunFootnote">Live execution statistics</small>
+                </article>
+
+                <article class="analytics-card activity-card">
+                    <div class="card-heading">
+                        <div class="heading-icon green-icon"><i data-lucide="activity"></i></div>
+                        <div><h3>Platform Capabilities</h3><p>Core intelligence services</p></div>
+                    </div>
+                    <div class="capability-list">
+                        <div class="capability-row"><span class="cap-icon"><i data-lucide="file-search"></i></span><div><strong>Document Intelligence</strong><small>Document upload and indexing</small></div><span class="cap-status">Available</span></div>
+                        <div class="capability-row"><span class="cap-icon"><i data-lucide="brain-circuit"></i></span><div><strong>Hybrid Knowledge Retrieval</strong><small>Semantic and keyword search</small></div><span class="cap-status">Available</span></div>
+                        <div class="capability-row"><span class="cap-icon"><i data-lucide="messages-square"></i></span><div><strong>AI Conversation</strong><small>Context-aware answers with sources</small></div><span class="cap-status">Available</span></div>
+                    </div>
+                </article>
+                            <article class="analytics-card search-analytics-card">
+                    <div class="card-heading">
+                        <div class="heading-icon orange-icon"><i data-lucide="search"></i></div>
+                        <div><h3>Knowledge Search Analytics</h3><p>Daily search activity · last 7 days</p></div>
+                        <span class="card-menu">● ● ●</span>
+                    </div>
+                    <div class="chart-container"><canvas id="searchChart"></canvas></div>
+                    <div class="chart-note"><span class="note-dot"></span><span id="searchTotalLabel">Loading search analytics...</span></div>
+                </article>
+
+                <article class="analytics-card assistant-analytics-card">
+                    <div class="card-heading">
+                        <div class="heading-icon green-icon"><i data-lucide="messages-square"></i></div>
+                        <div><h3>AI Assistant Analytics</h3><p>Daily questions · last 7 days</p></div>
+                        <span class="card-menu">● ● ●</span>
+                    </div>
+                    <div class="chart-container"><canvas id="assistantChart"></canvas></div>
+                    <div class="chart-note"><span class="note-dot"></span><span id="assistantTotalLabel">Loading assistant analytics...</span></div>
+                </article>
+</div>
+
+            <div class="bottom-grid">
+                <article class="bottom-card">
+                    <div class="bottom-card-heading"><div><h3><i data-lucide="folder-open"></i> Intelligence Workspace</h3><p>Continue with your platform tools</p></div></div>
+                    <div class="workspace-list">
+                        <a href="#documents" class="workspace-row"><span class="workspace-icon purple-bg"><i data-lucide="file-up"></i></span><span><strong>Document Intelligence</strong><small>Upload and index business documents</small></span><i data-lucide="arrow-up-right"></i></a>
+                        <a href="#search" class="workspace-row"><span class="workspace-icon orange-bg"><i data-lucide="search"></i></span><span><strong>Knowledge Search</strong><small>Find information across your knowledge base</small></span><i data-lucide="arrow-up-right"></i></a>
+                        <a href="#chat" class="workspace-row"><span class="workspace-icon green-bg"><i data-lucide="messages-square"></i></span><span><strong>AI Assistant</strong><small>Ask questions and explore answers</small></span><i data-lucide="arrow-up-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="bottom-card quick-card">
+                    <div class="bottom-card-heading"><div><h3><i data-lucide="zap"></i> Quick Actions</h3><p>Jump into an AI workflow</p></div></div>
+                    <div class="quick-grid">
+                        <a href="#documents" class="quick-action quick-purple"><i data-lucide="cloud-upload"></i><span>Upload Document</span></a>
+                        <a href="#search" class="quick-action quick-orange"><i data-lucide="search"></i><span>Search Knowledge</span></a>
+                        <a href="#chat" class="quick-action quick-green"><i data-lucide="message-circle"></i><span>Ask AI Assistant</span></a>
+                        <a href="#agent" class="quick-action quick-blue"><i data-lucide="bot"></i><span>Run AI Agent</span></a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="documents" class="section panel workspace-panel">
+            <div class="section-heading"><div><span class="section-kicker">KNOWLEDGE INGESTION</span><h2>Document Intelligence</h2><p>Upload business documents and add them to your searchable knowledge base.</p></div><span class="section-icon purple-icon"><i data-lucide="files"></i></span></div>
+            <div class="upload-area">
+                <div class="upload-symbol"><i data-lucide="cloud-upload"></i></div>
+                <h3>Upload your documents</h3>
+                <p>Choose a PDF, DOCX, TXT or CSV file to index.</p>
+                <input type="file" id="documentFile" accept=".pdf,.docx,.txt,.csv">
+                <button class="primary-btn" onclick="uploadDocument()"><i data-lucide="upload"></i> Upload & Index Document</button>
+                <div id="uploadResult" class="output-area"></div>
+            </div>
+        </section>
+
+        <section id="search" class="section panel workspace-panel">
+            <div class="section-heading"><div><span class="section-kicker">RETRIEVAL INTELLIGENCE</span><h2>Knowledge Search</h2><p>Explore relevant information across indexed enterprise documents.</p></div><span class="section-icon orange-icon"><i data-lucide="search"></i></span></div>
+            <div class="search-bar"><i data-lucide="search"></i><input id="searchQuery" type="text" placeholder="Search customer intelligence, policies, documents..."><button class="primary-btn" onclick="searchDocuments()">Search <i data-lucide="arrow-right"></i></button></div>
+            <div id="searchResults" class="results-area"><p class="empty-state">Your knowledge search results will appear here.</p></div>
+        </section>
+
+        <section id="chat" class="section panel workspace-panel">
+            <div class="section-heading"><div><span class="section-kicker">CONVERSATIONAL INTELLIGENCE</span><h2>AI Assistant</h2><p>Ask questions and receive context-aware answers from your knowledge base.</p></div><span class="section-icon green-icon"><i data-lucide="messages-square"></i></span></div>
+            <div id="chatMessages" class="chat-messages"><div class="message assistant">Hello! I'm your Enterprise AI Assistant. Ask me something about your uploaded documents.</div></div>
+            <div class="chat-input-row"><input id="chatInput" type="text" placeholder="Ask a question about your documents..." onkeydown="if(event.key==='Enter') sendChat()"><button class="primary-btn" onclick="sendChat()">Send <i data-lucide="send"></i></button></div>
+        </section>
+
+        <section id="agent" class="section panel workspace-panel">
+            <div class="section-heading"><div><span class="section-kicker">AUTONOMOUS WORKFLOWS</span><h2>AI Agent Workspace</h2><p>Submit a business goal to the intelligent agent service.</p></div><span class="section-icon blue-icon"><i data-lucide="bot"></i></span></div>
+            <label for="agentGoal">Agent Goal</label>
+            <textarea id="agentGoal" rows="4" placeholder="Example: Find customer CUST-1001 and summarize their purchase history."></textarea>
+            <div class="agent-actions"><button class="primary-btn" onclick="runAgent()">Submit Agent Goal <i data-lucide="arrow-up-right"></i></button><button class="secondary-btn" onclick="checkAgentStatus()">Check Agent Status</button></div>
+            <div id="agentResult" class="output-area"></div>
+        </section>
+
+        <footer><span>Enterprise AI Customer Intelligence & Operations Platform</span><span>FastAPI · PostgreSQL · RAG · AI Agent</span></footer>
+    </main>
+</div>
+<script src="https://unpkg.com/lucide@latest"></script>
+<script>if(window.lucide) lucide.createIcons();</script>
+<script src="script.js"></script>
+</body>
+</html>
+

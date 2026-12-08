@@ -1,0 +1,36 @@
+ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT
+
+Document Number: 22
+Customer ID: CUST-1022
+Support Ticket ID: TICKET-2022
+
+Customer Information:
+Customer is registered under customer reference CUST-1022.
+Customer department/product category: Home Appliances.
+Customer purchase value: INR 18450.
+Customer satisfaction rating: 4 out of 5.
+
+Support Case:
+Ticket reference: TICKET-2022.
+Reported issue: damaged product.
+Ticket priority: Medium.
+Current ticket status: In Progress.
+
+Resolution and Action:
+A replacement request was approved after inspection.
+
+Customer Service Notes:
+The support team recorded the issue under ticket TICKET-2022.
+The case belongs to the Home Appliances category.
+The reported issue was damaged product.
+The latest recorded resolution is: A replacement request was approved after inspection.
+
+Knowledge Base Summary:
+This document describes a unique customer support case.
+Customer reference: CUST-1022.
+Ticket reference: TICKET-2022.
+Product category: Home Appliances.
+Issue category: damaged product.
+Ticket status: In Progress.
+Purchase amount: INR 18450.
+Satisfaction score: 4/5.

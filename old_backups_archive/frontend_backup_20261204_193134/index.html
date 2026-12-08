@@ -1,0 +1,127 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise AI | Customer Intelligence</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="app-layout">
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon"><i data-lucide="brain-circuit"></i></div>
+            <div><h2>Enterprise AI</h2><span>INTELLIGENCE PLATFORM</span></div>
+        </div>
+        <div class="nav-label">WORKSPACE</div>
+        <nav>
+            <a href="#dashboard" class="nav-item active"><i data-lucide="layout-dashboard"></i><span>Dashboard</span></a>
+            <a href="#documents" class="nav-item"><i data-lucide="files"></i><span>Documents</span></a>
+            <a href="#search" class="nav-item"><i data-lucide="search"></i><span>Knowledge Search</span></a>
+            <a href="#chat" class="nav-item"><i data-lucide="messages-square"></i><span>AI Assistant</span></a>
+            <a href="#agent" class="nav-item"><i data-lucide="bot"></i><span>AI Agent</span></a>
+        </nav>
+        <div class="sidebar-bottom">
+            <div class="secure-card">
+                <span class="secure-icon"><i data-lucide="shield-check"></i></span>
+                <strong>Secure AI Workspace</strong>
+                <small>Enterprise-grade intelligence</small>
+            </div>
+            <div class="profile">
+                <div class="avatar">AI</div>
+                <div><strong>Admin Workspace</strong><small>Platform Administrator</small></div>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <header class="topbar">
+            <div><p class="breadcrumb">Workspace / Overview</p><h1>Customer Intelligence Dashboard</h1></div>
+            <div class="top-actions"><span id="apiStatus" class="api-badge">Connecting...</span><div class="top-avatar">AD</div></div>
+        </header>
+
+        <section id="dashboard" class="section">
+            <div class="welcome-banner">
+                <div>
+                    <span class="eyebrow">ENTERPRISE AI PLATFORM</span>
+                    <h2>Welcome to your AI workspace.</h2>
+                    <p>Manage documents, explore knowledge, and interact with intelligent AI services.</p>
+                </div>
+                <div class="welcome-symbol"><i data-lucide="sparkles"></i></div>
+            </div>
+
+            <div class="section-heading">
+                <div><h2>Platform Overview</h2><p>Live status of your enterprise services</p></div>
+                <span class="live-label"><i></i> LIVE STATUS</span>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card"><div class="stat-top"><span>Backend API</span><span class="stat-icon purple"><i data-lucide="server"></i></span></div><h3 id="backendStat">Checking...</h3><small>Application service</small></div>
+                <div class="stat-card"><div class="stat-top"><span>Database</span><span class="stat-icon blue"><i data-lucide="database"></i></span></div><h3 id="databaseStat">Checking...</h3><small>PostgreSQL connection</small></div>
+                <div class="stat-card"><div class="stat-top"><span>Knowledge Search</span><span class="stat-icon green"><i data-lucide="search-check"></i></span></div><h3>Ready</h3><small>RAG retrieval service</small></div>
+                <div class="stat-card"><div class="stat-top"><span>AI Agent</span><span class="stat-icon orange"><i data-lucide="bot"></i></span></div><h3>Available</h3><small>Agent API service</small></div>
+            </div>
+
+            <div class="analytics-grid">
+                <div class="analytics-card">
+                    <div class="analytics-heading"><div><h3>Document Distribution</h3><p>Uploaded document formats</p></div><span class="chart-icon">◉</span></div>
+                    <div class="chart-container"><canvas id="documentChart"></canvas></div>
+                    <div class="chart-legend"><span>PDF: 2</span><span>TXT: 4</span><span>DOCX: 1</span><span>CSV: 1</span></div>
+                </div>
+                <div class="analytics-card">
+                    <div class="analytics-heading"><div><h3>Agent Run Status</h3><p>Recorded agent requests</p></div><span class="chart-icon">✦</span></div>
+                    <div class="chart-container"><canvas id="agentChart"></canvas></div>
+                    <div class="agent-chart-info"><strong>1</strong><span>Accepted request recorded</span><small>Run ID: 6 · Completion not verified</small></div>
+                </div>
+                <div class="analytics-card activity-card">
+                    <div class="analytics-heading"><div><h3>Recent Platform Activity</h3><p>Latest verified operations</p></div><span class="chart-icon">◷</span></div>
+                    <div class="activity-list">
+                        <div class="activity-item"><span class="activity-dot green-dot"></span><div><strong>Document Search</strong><small>3 search results returned</small></div><span class="activity-tag">Success</span></div>
+                        <div class="activity-item"><span class="activity-dot blue-dot"></span><div><strong>AI Assistant</strong><small>Answer and sources returned</small></div><span class="activity-tag">Success</span></div>
+                        <div class="activity-item"><span class="activity-dot purple-dot"></span><div><strong>Agent Request</strong><small>Run ID 6 accepted</small></div><span class="activity-tag">Accepted</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="documents" class="section panel">
+            <div class="section-heading"><div><h2>Document Intelligence</h2><p>Upload documents and add them to your knowledge base.</p></div><span class="section-icon"><i data-lucide="file-text"></i></span></div>
+            <div class="upload-area">
+                <div class="upload-symbol"><i data-lucide="cloud-upload"></i></div>
+                <h3>Upload your documents</h3>
+                <p>Choose a PDF, DOCX, TXT or CSV file to index.</p>
+                <input type="file" id="documentFile" accept=".pdf,.docx,.txt,.csv">
+                <button class="primary-btn" onclick="uploadDocument()">Upload & Index Document</button>
+                <div id="uploadResult" class="output-area"></div>
+            </div>
+        </section>
+
+        <section id="search" class="section panel">
+            <div class="section-heading"><div><h2>Knowledge Search</h2><p>Find relevant information across your indexed documents.</p></div><span class="section-icon"><i data-lucide="search"></i></span></div>
+            <div class="search-bar"><span><i data-lucide="search"></i></span><input id="searchQuery" type="text" placeholder="Search customer intelligence, policies, documents..."><button class="primary-btn" onclick="searchDocuments()">Search</button></div>
+            <div id="searchResults" class="results-area"><p class="empty-state">Your search results will appear here.</p></div>
+        </section>
+
+        <section id="chat" class="section panel">
+            <div class="section-heading"><div><h2>AI Assistant</h2><p>Ask questions and retrieve answers from your knowledge base.</p></div><span class="section-icon"><i data-lucide="messages-square"></i></span></div>
+            <div id="chatMessages" class="chat-messages"><div class="message assistant">Hello! I'm your Enterprise AI Assistant. Ask me something about your uploaded documents.</div></div>
+            <div class="chat-input-row"><input id="chatInput" type="text" placeholder="Ask your question..." onkeydown="if(event.key==='Enter') sendChat()"><button class="primary-btn" onclick="sendChat()">Send <i data-lucide="send"></i></button></div>
+        </section>
+
+        <section id="agent" class="section panel">
+            <div class="section-heading"><div><h2>AI Agent Workspace</h2><p>Submit a business goal to the agent service.</p></div><span class="section-icon"><i data-lucide="bot"></i></span></div>
+            <label for="agentGoal">Agent Goal</label>
+            <textarea id="agentGoal" rows="4" placeholder="Example: Find customer CUST-1001 and summarize their purchase history."></textarea>
+            <div class="agent-actions"><button class="primary-btn" onclick="runAgent()">Submit Agent Goal <i data-lucide="arrow-up-right"></i></button><button class="secondary-btn" onclick="checkAgentStatus()">Check Agent Status</button></div>
+            <div id="agentResult" class="output-area"></div>
+        </section>
+
+        <footer><span>Enterprise AI Customer Intelligence Platform</span><span>Powered by FastAPI | PostgreSQL | RAG</span></footer>
+    </main>
+</div>
+<script src="https://unpkg.com/lucide@latest"></script>
+<script>if(window.lucide) lucide.createIcons();</script>
+<script src="script.js"></script>
+</body>
+</html>

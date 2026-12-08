@@ -1,0 +1,22 @@
+from fastapi import APIRouter
+from pydantic import BaseModel, Field
+
+router = APIRouter(
+    prefix="/chat",
+    tags=["Chat"]
+)
+
+
+class ChatRequest(BaseModel):
+    message: str = Field(..., min_length=1, max_length=5000)
+    conversation_id: str | None = None
+
+
+@router.post("/")
+async def chat(request: ChatRequest):
+    return {
+        "conversation_id": request.conversation_id,
+        "question": request.message,
+        "answer": "The AI chat service is being initialized.",
+        "status": "received"
+    }

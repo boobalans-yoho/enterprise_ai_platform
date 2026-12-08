@@ -1,0 +1,36 @@
+ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT
+
+Document Number: 7
+Customer ID: CUST-1007
+Support Ticket ID: TICKET-2007
+
+Customer Information:
+Customer is registered under customer reference CUST-1007.
+Customer department/product category: Accessories.
+Customer purchase value: INR 7575.
+Customer satisfaction rating: 4 out of 5.
+
+Support Case:
+Ticket reference: TICKET-2007.
+Reported issue: installation issue.
+Ticket priority: High.
+Current ticket status: Escalated.
+
+Resolution and Action:
+The missing accessory was dispatched separately.
+
+Customer Service Notes:
+The support team recorded the issue under ticket TICKET-2007.
+The case belongs to the Accessories category.
+The reported issue was installation issue.
+The latest recorded resolution is: The missing accessory was dispatched separately.
+
+Knowledge Base Summary:
+This document describes a unique customer support case.
+Customer reference: CUST-1007.
+Ticket reference: TICKET-2007.
+Product category: Accessories.
+Issue category: installation issue.
+Ticket status: Escalated.
+Purchase amount: INR 7575.
+Satisfaction score: 4/5.

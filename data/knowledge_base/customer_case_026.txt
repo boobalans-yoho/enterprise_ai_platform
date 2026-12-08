@@ -1,0 +1,36 @@
+ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT
+
+Document Number: 26
+Customer ID: CUST-1026
+Support Ticket ID: TICKET-2026
+
+Customer Information:
+Customer is registered under customer reference CUST-1026.
+Customer department/product category: Mobile Devices.
+Customer purchase value: INR 21350.
+Customer satisfaction rating: 5 out of 5.
+
+Support Case:
+Ticket reference: TICKET-2026.
+Reported issue: product replacement.
+Ticket priority: Medium.
+Current ticket status: In Progress.
+
+Resolution and Action:
+The customer received troubleshooting instructions.
+
+Customer Service Notes:
+The support team recorded the issue under ticket TICKET-2026.
+The case belongs to the Mobile Devices category.
+The reported issue was product replacement.
+The latest recorded resolution is: The customer received troubleshooting instructions.
+
+Knowledge Base Summary:
+This document describes a unique customer support case.
+Customer reference: CUST-1026.
+Ticket reference: TICKET-2026.
+Product category: Mobile Devices.
+Issue category: product replacement.
+Ticket status: In Progress.
+Purchase amount: INR 21350.
+Satisfaction score: 5/5.

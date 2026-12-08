@@ -1,0 +1,245 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101827">
+    <title>Enterprise AI | Customer Intelligence</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+        <div class="brand">
+            <div class="brand-mark">AI</div>
+            <div>
+                <div class="brand-name">NEXUS<span>AI</span></div>
+                <div class="brand-caption">ENTERPRISE PLATFORM</div>
+            </div>
+        </div>
+
+        <div class="workspace-label">WORKSPACE</div>
+        <nav class="navigation" aria-label="Main navigation">
+            <button class="nav-item active" data-view="dashboard">
+                <span class="nav-icon">◫</span><span>Overview</span>
+            </button>
+            <button class="nav-item" data-view="documents">
+                <span class="nav-icon">▤</span><span>Documents</span>
+            </button>
+            <button class="nav-item" data-view="search">
+                <span class="nav-icon">⌕</span><span>Knowledge Search</span>
+            </button>
+            <button class="nav-item" data-view="assistant">
+                <span class="nav-icon">✧</span><span>AI Assistant</span>
+            </button>
+            <button class="nav-item" data-view="agent">
+                <span class="nav-icon">⌘</span><span>AI Agent</span>
+            </button>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-status">
+                <span class="status-dot" id="sidebarStatusDot"></span>
+                <div>
+                    <strong id="sidebarStatus">Connecting...</strong>
+                    <small>Backend connection</small>
+                </div>
+            </div>
+            <div class="sidebar-footer">CUSTOMER INTELLIGENCE<br>PLATFORM · VERSION 1.0</div>
+        </div>
+    </aside>
+
+    <main class="main-area">
+        <header class="topbar">
+            <div class="topbar-left">
+                <button class="mobile-menu" id="mobileMenu" aria-label="Toggle navigation">☰</button>
+                <div>
+                    <div class="breadcrumb">Workspace <span>/</span> <strong id="breadcrumbCurrent">Overview</strong></div>
+                    <div class="topbar-title" id="pageTitle">Overview</div>
+                </div>
+            </div>
+            <div class="topbar-right">
+                <div class="api-pill">
+                    <span class="status-dot" id="apiDot"></span>
+                    <span id="apiStatus">Checking API</span>
+                </div>
+                <div class="avatar">AD</div>
+            </div>
+        </header>
+
+        <div class="content-area">
+            <!-- DASHBOARD -->
+            <section class="view active" id="view-dashboard">
+                <div class="welcome-row">
+                    <div>
+                        <div class="eyebrow">ENTERPRISE AI PLATFORM</div>
+                        <h1>Welcome to your AI workspace.</h1>
+                        <p class="muted">Manage documents, explore knowledge, and interact with intelligent AI services.</p>
+                    </div>
+                    <div class="date-chip" id="todayLabel">CUSTOMER INTELLIGENCE</div>
+                </div>
+
+                <div class="section-heading">
+                    <div><h2>Platform Overview</h2><p>Live status of your enterprise services</p></div>
+                    <button class="btn btn-quiet btn-small" id="refreshHealth">↻ Refresh status</button>
+                </div>
+
+                <div class="stats-grid">
+                    <article class="stat-card">
+                        <div class="stat-top"><span>Backend API</span><span class="stat-icon purple">⌁</span></div>
+                        <div class="stat-value" id="backendValue">Checking</div>
+                        <div class="stat-foot"><span class="status-dot" id="backendDot"></span><span id="backendMessage">Connecting to service</span></div>
+                    </article>
+                    <article class="stat-card">
+                        <div class="stat-top"><span>Database</span><span class="stat-icon blue">▤</span></div>
+                        <div class="stat-value" id="databaseValue">Checking</div>
+                        <div class="stat-foot"><span class="status-dot" id="databaseDot"></span><span id="databaseMessage">Checking connection</span></div>
+                    </article>
+                    <article class="stat-card">
+                        <div class="stat-top"><span>Knowledge Base</span><span class="stat-icon teal">◈</span></div>
+                        <div class="stat-value">Available</div>
+                        <div class="stat-foot"><span class="status-dot online"></span><span>Search service configured</span></div>
+                    </article>
+                    <article class="stat-card">
+                        <div class="stat-top"><span>AI Agent Service</span><span class="stat-icon amber">⌘</span></div>
+                        <div class="stat-value" id="agentServiceValue">Checking</div>
+                        <div class="stat-foot"><span class="status-dot" id="agentServiceDot"></span><span id="agentServiceMessage">Checking service</span></div>
+                    </article>
+                </div>
+
+                <div class="section-heading section-heading-spaced">
+                    <div><h2>Analytics snapshot</h2><p>Previously verified sample dataset · not live database totals</p></div>
+                    <span class="snapshot-tag">VERIFIED SAMPLE</span>
+                </div>
+
+                <div class="analytics-grid">
+                    <article class="panel chart-panel">
+                        <div class="panel-heading"><div><h3>Document Distribution</h3><p>Sample dataset · 8 documents</p></div><span class="panel-symbol">◉</span></div>
+                        <div class="chart-layout">
+                            <div class="donut-wrap" id="documentDonut" aria-label="Document distribution chart"></div>
+                            <div class="chart-legend" id="documentLegend"></div>
+                        </div>
+                    </article>
+                    <article class="panel chart-panel">
+                        <div class="panel-heading"><div><h3>Agent Run Status</h3><p>Previously verified request snapshot</p></div><span class="panel-symbol">⌘</span></div>
+                        <div class="chart-layout">
+                            <div class="donut-wrap" id="agentDonut" aria-label="Agent request status chart"></div>
+                            <div class="chart-legend" id="agentLegend"></div>
+                        </div>
+                        <div class="chart-note">Accepted means the request was saved. It does not indicate task execution.</div>
+                    </article>
+                </div>
+
+                <div class="section-heading section-heading-spaced">
+                    <div><h2>Quick actions</h2><p>Jump into your workspace</p></div>
+                </div>
+                <div class="quick-grid">
+                    <button class="quick-card" data-goto="documents"><span class="quick-icon purple">＋</span><span><strong>Upload documents</strong><small>Add PDF, DOCX, TXT or CSV files</small></span><span class="quick-arrow">→</span></button>
+                    <button class="quick-card" data-goto="search"><span class="quick-icon blue">⌕</span><span><strong>Search knowledge</strong><small>Find relevant document content</small></span><span class="quick-arrow">→</span></button>
+                    <button class="quick-card" data-goto="assistant"><span class="quick-icon teal">✧</span><span><strong>Ask AI Assistant</strong><small>Get answers from your documents</small></span><span class="quick-arrow">→</span></button>
+                </div>
+                <div class="last-checked" id="lastChecked">Status has not been checked yet.</div>
+            </section>
+
+            <!-- DOCUMENTS -->
+            <section class="view" id="view-documents">
+                <div class="page-intro">
+                    <div class="eyebrow">KNOWLEDGE MANAGEMENT</div>
+                    <h1>Document Management</h1>
+                    <p class="muted">Upload supported files to store and index them in your knowledge base.</p>
+                </div>
+                <div class="panel upload-panel">
+                    <div class="upload-heading"><div class="upload-icon">⇧</div><div><h2>Upload a document</h2><p>Supported formats: PDF, DOCX, TXT and CSV</p></div></div>
+                    <label class="drop-zone" for="documentFile" id="dropZone">
+                        <span class="upload-cloud">⇧</span>
+                        <strong>Choose a file to upload</strong>
+                        <span>Click here to browse your computer</span>
+                        <small>Maximum file size depends on server configuration</small>
+                    </label>
+                    <input type="file" id="documentFile" accept=".pdf,.docx,.txt,.csv" hidden>
+                    <div class="selected-file" id="selectedFile">No file selected</div>
+                    <button class="btn btn-primary" id="uploadDocument" disabled>Upload document <span>→</span></button>
+                    <div id="uploadResult" class="result-area" aria-live="polite"></div>
+                </div>
+                <div class="info-grid">
+                    <div class="info-card"><span class="file-type pdf">PDF</span><div><strong>PDF documents</strong><small>Portable Document Format</small></div></div>
+                    <div class="info-card"><span class="file-type docx">DOC</span><div><strong>Word documents</strong><small>DOCX format</small></div></div>
+                    <div class="info-card"><span class="file-type txt">TXT</span><div><strong>Text documents</strong><small>Plain text files</small></div></div>
+                    <div class="info-card"><span class="file-type csv">CSV</span><div><strong>Data files</strong><small>Comma-separated values</small></div></div>
+                </div>
+            </section>
+
+            <!-- SEARCH -->
+            <section class="view" id="view-search">
+                <div class="page-intro">
+                    <div class="eyebrow">RETRIEVAL AUGMENTED GENERATION</div>
+                    <h1>Knowledge Search</h1>
+                    <p class="muted">Search indexed document content using semantic and hybrid retrieval.</p>
+                </div>
+                <div class="panel search-panel">
+                    <label for="searchQuery" class="field-label">What are you looking for?</label>
+                    <div class="search-input-row">
+                        <input id="searchQuery" type="search" placeholder="Example: What was the customer's delivery issue?" maxlength="1000">
+                        <button class="btn btn-primary" id="searchDocuments">Search <span>⌕</span></button>
+                    </div>
+                    <div class="search-hint">Enter at least 2 characters. Results include document citations when available.</div>
+                </div>
+                <div class="results-heading" id="searchHeading" hidden></div>
+                <div id="searchResults" class="results-list" aria-live="polite"></div>
+            </section>
+
+            <!-- ASSISTANT -->
+            <section class="view" id="view-assistant">
+                <div class="page-intro">
+                    <div class="eyebrow">DOCUMENT-AWARE CONVERSATION</div>
+                    <h1>AI Assistant</h1>
+                    <p class="muted">Ask questions and retrieve relevant information from your indexed documents.</p>
+                </div>
+                <div class="panel chat-panel">
+                    <div class="chat-header"><div class="assistant-avatar">✧</div><div><strong>Enterprise Knowledge Assistant</strong><small><span class="status-dot online"></span> Connected to chat API</small></div><span class="chat-label">RAG ASSISTANT</span></div>
+                    <div class="chat-messages" id="chatMessages" aria-live="polite">
+                        <div class="message assistant-message"><div class="message-avatar">AI</div><div class="message-body"><div class="message-role">Assistant</div><div class="message-bubble">Hello! Ask me a question about your uploaded and indexed documents. I will return relevant content with available citations.</div></div></div>
+                    </div>
+                    <div class="chat-compose">
+                        <textarea id="chatInput" rows="2" maxlength="5000" placeholder="Ask something about your documents..."></textarea>
+                        <button class="send-button" id="sendChat" aria-label="Send message">↑</button>
+                    </div>
+                    <div class="chat-foot">Responses are based on retrieved document content. Verify important information against the cited source.</div>
+                </div>
+                <div class="conversation-id" id="conversationInfo">A new conversation will be created when you send your first message.</div>
+            </section>
+
+            <!-- AGENT -->
+            <section class="view" id="view-agent">
+                <div class="page-intro">
+                    <div class="eyebrow">TASK REQUEST INTERFACE</div>
+                    <h1>AI Agent</h1>
+                    <p class="muted">Submit an operational goal and track the request acceptance response.</p>
+                </div>
+                <div class="agent-grid">
+                    <div class="panel agent-form-panel">
+                        <div class="panel-heading"><div><h2>Submit an agent goal</h2><p>Describe the task you want to request</p></div><span class="panel-symbol">⌘</span></div>
+                        <label class="field-label" for="agentGoal">Agent goal</label>
+                        <textarea id="agentGoal" class="agent-textarea" maxlength="5000" placeholder="Example: Review customer feedback and summarize the main delivery concerns."></textarea>
+                        <div class="field-meta"><span>Be clear and specific about the desired outcome.</span><span id="goalCounter">0 / 5000</span></div>
+                        <button class="btn btn-primary" id="runAgent">Submit agent request <span>→</span></button>
+                        <div id="agentResult" class="result-area" aria-live="polite"></div>
+                    </div>
+                    <div class="panel agent-status-panel">
+                        <div class="panel-heading"><div><h2>Agent service status</h2><p>API readiness information</p></div></div>
+                        <div class="agent-status-display"><span class="status-orb">⌘</span><div><strong id="agentStatusValue">Checking...</strong><small id="agentStatusMessage">Checking agent service</small></div></div>
+                        <div class="status-detail"><span>Maximum iterations</span><strong id="agentIterations">—</strong></div>
+                        <button class="btn btn-secondary btn-full" id="checkAgentStatus">↻ Refresh agent status</button>
+                        <div class="notice">The current backend stores requests with an <strong>accepted</strong> status. It does not expose task execution progress or completion history.</div>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="main-footer"><span>NEXUS AI · ENTERPRISE CUSTOMER INTELLIGENCE</span><span>Powered by your local FastAPI backend</span></footer>
+        </div>
+    </main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>

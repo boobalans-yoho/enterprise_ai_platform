@@ -1,0 +1,36 @@
+ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT
+
+Document Number: 17
+Customer ID: CUST-1017
+Support Ticket ID: TICKET-2017
+
+Customer Information:
+Customer is registered under customer reference CUST-1017.
+Customer department/product category: Accessories.
+Customer purchase value: INR 14825.
+Customer satisfaction rating: 5 out of 5.
+
+Support Case:
+Ticket reference: TICKET-2017.
+Reported issue: installation issue.
+Ticket priority: Low.
+Current ticket status: Resolved.
+
+Resolution and Action:
+The missing accessory was dispatched separately.
+
+Customer Service Notes:
+The support team recorded the issue under ticket TICKET-2017.
+The case belongs to the Accessories category.
+The reported issue was installation issue.
+The latest recorded resolution is: The missing accessory was dispatched separately.
+
+Knowledge Base Summary:
+This document describes a unique customer support case.
+Customer reference: CUST-1017.
+Ticket reference: TICKET-2017.
+Product category: Accessories.
+Issue category: installation issue.
+Ticket status: Resolved.
+Purchase amount: INR 14825.
+Satisfaction score: 5/5.

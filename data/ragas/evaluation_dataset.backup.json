@@ -1,0 +1,178 @@
+
+[
+  {
+    "question": "What is the customer ID of the customer with a delivery delay?",
+    "ground_truth": "CUST-1001",
+    "customer_id": "CUST-1001",
+    "category": "simple",
+    "answerable": true
+  },
+  {
+    "question": "What was the delivery issue reported by customer CUST-1001?",
+    "ground_truth": "The laptop delivery arrived three days later than the estimated date.",
+    "customer_id": "CUST-1001",
+    "category": "simple",
+    "answerable": true
+  },
+  {
+    "question": "Which ticket belongs to customer CUST-1001?",
+    "ground_truth": "TICKET-2001",
+    "customer_id": "CUST-1001",
+    "category": "simple",
+    "answerable": true
+  },
+  {
+    "question": "What is the customer ID CUST-1010 associated with?",
+    "ground_truth": "Customer record CUST-1010.",
+    "customer_id": "CUST-1010",
+    "category": "simple",
+    "answerable": true
+  },
+  {
+    "question": "Find the customer record for CUST-1025.",
+    "ground_truth": "Customer record CUST-1025.",
+    "customer_id": "CUST-1025",
+    "category": "simple",
+    "answerable": true
+  },
+  {
+    "question": "Retrieve the details for customer CUST-1030.",
+    "ground_truth": "Customer record CUST-1030.",
+    "customer_id": "CUST-1030",
+    "category": "simple",
+    "answerable": true
+  },
+  {
+    "question": "Which ticket is associated with CUST-1040?",
+    "ground_truth": "TICKET-2040",
+    "customer_id": "CUST-1040",
+    "category": "simple",
+    "answerable": true
+  },
+  {
+    "question": "Find the record for CUST-1047.",
+    "ground_truth": "Customer record CUST-1047.",
+    "customer_id": "CUST-1047",
+    "category": "simple",
+    "answerable": true
+  },
+  {
+    "question": "Retrieve customer CUST-1050.",
+    "ground_truth": "Customer record CUST-1050.",
+    "customer_id": "CUST-1050",
+    "category": "simple",
+    "answerable": true
+  },
+  {
+    "question": "Find the customer information for CUST-1060.",
+    "ground_truth": "Customer record CUST-1060.",
+    "customer_id": "CUST-1060",
+    "category": "simple",
+    "answerable": true
+  },
+  {
+    "question": "Which customer has ticket TICKET-2020?",
+    "ground_truth": "Customer CUST-1020.",
+    "customer_id": "CUST-1020",
+    "category": "simple",
+    "answerable": true
+  },
+  {
+    "question": "Retrieve the record of CUST-1005.",
+    "ground_truth": "Customer record CUST-1005.",
+    "customer_id": "CUST-1005",
+    "category": "simple",
+    "answerable": true
+  },
+  {
+    "question": "What issue did customer CUST-1015 report and what was its resolution?",
+    "ground_truth": "The issue and resolution recorded in the customer support record.",
+    "customer_id": "CUST-1015",
+    "category": "multi",
+    "answerable": true
+  },
+  {
+    "question": "Summarize the support ticket and customer status for CUST-1020.",
+    "ground_truth": "The support ticket details and customer status recorded for CUST-1020.",
+    "customer_id": "CUST-1020",
+    "category": "multi",
+    "answerable": true
+  },
+  {
+    "question": "What are the issue, priority, and ticket status for CUST-1035?",
+    "ground_truth": "The issue, priority, and status recorded in the CUST-1035 support ticket.",
+    "customer_id": "CUST-1035",
+    "category": "multi",
+    "answerable": true
+  },
+  {
+    "question": "Explain the customer problem and satisfaction information for CUST-1045.",
+    "ground_truth": "The customer problem and satisfaction information recorded for CUST-1045.",
+    "customer_id": "CUST-1045",
+    "category": "multi",
+    "answerable": true
+  },
+  {
+    "question": "What purchase and support information is available for CUST-1055?",
+    "ground_truth": "The purchase and support information recorded for CUST-1055.",
+    "customer_id": "CUST-1055",
+    "category": "multi",
+    "answerable": true
+  },
+  {
+    "question": "Describe the ticket issue, resolution, and department for CUST-1060.",
+    "ground_truth": "The ticket issue, resolution, and department recorded for CUST-1060.",
+    "customer_id": "CUST-1060",
+    "category": "multi",
+    "answerable": true
+  },
+  {
+    "question": "What is the recorded purchase value for customer CUST-1001?",
+    "ground_truth": "The purchase value recorded in the customer record.",
+    "customer_id": "CUST-1001",
+    "category": "table_csv",
+    "answerable": true
+  },
+  {
+    "question": "Find the ticket priority for customer CUST-1025.",
+    "ground_truth": "The priority recorded in the customer support record.",
+    "customer_id": "CUST-1025",
+    "category": "table_csv",
+    "answerable": true
+  },
+  {
+    "question": "What is the satisfaction score for CUST-1047?",
+    "ground_truth": "The satisfaction score recorded in the customer record.",
+    "customer_id": "CUST-1047",
+    "category": "table_csv",
+    "answerable": true
+  },
+  {
+    "question": "Which department handles the ticket for CUST-1050?",
+    "ground_truth": "The department recorded in the customer support record.",
+    "customer_id": "CUST-1050",
+    "category": "table_csv",
+    "answerable": true
+  },
+  {
+    "question": "What is the passport number of CUST-1001?",
+    "ground_truth": "",
+    "customer_id": null,
+    "category": "unanswerable",
+    "answerable": false
+  },
+  {
+    "question": "What is the bank account number of CUST-1025?",
+    "ground_truth": "",
+    "customer_id": null,
+    "category": "unanswerable",
+    "answerable": false
+  },
+  {
+    "question": "What is the home address of CUST-1060?",
+    "ground_truth": "",
+    "customer_id": null,
+    "category": "unanswerable",
+    "answerable": false
+  }
+]

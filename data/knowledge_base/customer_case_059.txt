@@ -1,0 +1,36 @@
+ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT
+
+Document Number: 59
+Customer ID: CUST-1059
+Support Ticket ID: TICKET-2059
+
+Customer Information:
+Customer is registered under customer reference CUST-1059.
+Customer department/product category: Gaming.
+Customer purchase value: INR 45275.
+Customer satisfaction rating: 5 out of 5.
+
+Support Case:
+Ticket reference: TICKET-2059.
+Reported issue: missing accessory.
+Ticket priority: High.
+Current ticket status: Escalated.
+
+Resolution and Action:
+The service team scheduled a follow-up appointment.
+
+Customer Service Notes:
+The support team recorded the issue under ticket TICKET-2059.
+The case belongs to the Gaming category.
+The reported issue was missing accessory.
+The latest recorded resolution is: The service team scheduled a follow-up appointment.
+
+Knowledge Base Summary:
+This document describes a unique customer support case.
+Customer reference: CUST-1059.
+Ticket reference: TICKET-2059.
+Product category: Gaming.
+Issue category: missing accessory.
+Ticket status: Escalated.
+Purchase amount: INR 45275.
+Satisfaction score: 5/5.

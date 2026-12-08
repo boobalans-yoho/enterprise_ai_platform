@@ -1,0 +1,93 @@
+from uuid import uuid4
+
+from fastapi import APIRouter, Depends, Request, HTTPException
+from pydantic import BaseModel, Field
+from sqlalchemy.orm import Session
+
+from app.database import get_db
+from app.rag.conversation import save_message
+
+router = APIRouter(
+    prefix="/chat",
+    tags=["Chat"]
+)
+
+
+class ChatRequest(BaseModel):
+    message: str = Field(..., min_length=1, max_length=5000)
+    conversation_id: str | None = None
+
+
+@router.post("/")
+async def chat(
+    body: ChatRequest,
+    db: Session = Depends(get_db),
+    request: Request = None,
+):
+    conversation_id = body.conversation_id or str(uuid4())
+
+    save_message(
+        db=db,
+        conversation_id=conversation_id,
+        role="user",
+        content=body.message,
+    )
+
+    try:
+        if request is None:
+            answer = "Chat service initialized successfully."
+            save_message(
+                db=db,
+                conversation_id=conversation_id,
+                role="assistant",
+                content=answer,
+            )
+            return {
+                "conversation_id": conversation_id,
+                "question": body.message,
+                "answer": answer,
+                "sources": [],
+                "total_results": 0,
+                "status": "received",
+            }
+
+        pipeline = request.app.state.rag_pipeline
+
+        results = pipeline.search(
+            query=body.message,
+            top_k=5,
+        )
+
+        if not results:
+            answer = "I could not find relevant information in the uploaded documents."
+        else:
+            answer = "\n\n".join(
+                f"{item.get('text', '')}\n{item.get('citation', '')}"
+                for item in results[:3]
+            )
+
+        save_message(
+            db=db,
+            conversation_id=conversation_id,
+            role="assistant",
+            content=answer,
+        )
+
+        return {
+            "conversation_id": conversation_id,
+            "question": body.message,
+            "answer": answer,
+            "sources": [
+                item.get("citation")
+                for item in results
+            ],
+            "total_results": len(results),
+            "status": "success",
+        }
+
+    except Exception as exc:
+        db.rollback()
+        raise HTTPException(
+            status_code=500,
+            detail=f"Chat processing failed: {str(exc)}"
+        )

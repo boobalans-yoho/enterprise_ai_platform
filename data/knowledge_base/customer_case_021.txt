@@ -1,0 +1,36 @@
+ENTERPRISE CUSTOMER SUPPORT KNOWLEDGE DOCUMENT
+
+Document Number: 21
+Customer ID: CUST-1021
+Support Ticket ID: TICKET-2021
+
+Customer Information:
+Customer is registered under customer reference CUST-1021.
+Customer department/product category: Electronics.
+Customer purchase value: INR 17725.
+Customer satisfaction rating: 3 out of 5.
+
+Support Case:
+Ticket reference: TICKET-2021.
+Reported issue: delivery delay.
+Ticket priority: Low.
+Current ticket status: Resolved.
+
+Resolution and Action:
+The support team arranged priority delivery.
+
+Customer Service Notes:
+The support team recorded the issue under ticket TICKET-2021.
+The case belongs to the Electronics category.
+The reported issue was delivery delay.
+The latest recorded resolution is: The support team arranged priority delivery.
+
+Knowledge Base Summary:
+This document describes a unique customer support case.
+Customer reference: CUST-1021.
+Ticket reference: TICKET-2021.
+Product category: Electronics.
+Issue category: delivery delay.
+Ticket status: Resolved.
+Purchase amount: INR 17725.
+Satisfaction score: 3/5.

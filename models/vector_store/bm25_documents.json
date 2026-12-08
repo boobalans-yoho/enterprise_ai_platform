@@ -1,0 +1,41 @@
+[
+  {
+    "chunk_id": 0,
+    "text": "[Page 1]\nEnterprise AI Customer Intelligence Platform — Sample PDF\nPage 1\n Enterprise AI Customer Intelligence Platform\n Sample Customer Profile & Support Case | Synthetic demonstration data\n1. Customer Profile\nField\nValue\nField\nValue\nCustomer ID\nCUST-1001\nCustomer Name\nArun Kumar\nAge\n29\nLocation\nChennai, India\nAccount Status\nActive\nCustomer Segment\nReturning Customer\nJoin Date\n2024-06-12\nPreferred Channel\nEmail\n2. Purchase History\nOrder ID\nDate\nProduct\nAmount (INR)\nStatus\nORD-501\n2026-08-10\nWireless Headphones\n4,500\nDelivered\nORD-642\n2026-10-02\nSmartphone\n32,000\nDelivered\nORD-711\n2026-11-15\nLaptop\n75,000\nDelivered\nTotal recorded purchase value: INR 1,11,500\n3. Customer Support Ticket\nTicket Field\nRecorded Information\nTicket ID\nTICKET-2048\nCategory\nDelivery\nPriority\nMedium\nCreated Date\n2026-11-18\nStatus\nResolved\nIssue Summary\nThe laptop delivery arrived three days later than the estimated date.\nResolution\nSupport apologized, confirmed delivery, and applied a shipping-fee credit.\n4.",
+    "source": "ec3b55828b7942779146195fe54e260b.pdf",
+    "metadata": {
+      "source": "ec3b55828b7942779146195fe54e260b.pdf",
+      "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\documents\\ec3b55828b7942779146195fe54e260b.pdf",
+      "file_type": "pdf",
+      "chunk_id": 0,
+      "start_index": 0,
+      "end_index": 996
+    }
+  },
+  {
+    "chunk_id": 1,
+    "text": "op delivery arrived three days later than the estimated date.\nResolution\nSupport apologized, confirmed delivery, and applied a shipping-fee credit.\n4. Customer Feedback for NLP Analysis\n\"The laptop is working very well and the quality is excellent. However, the delivery was late, which caused inconvenience.\nThe support representative was polite and helped resolve the issue.\"\nSuggested analysis targets (not precomputed model predictions): sentiment, ticket category, priority, customer\nintent, and named entities such as product, dates, order IDs, and monetary values.\n5. Platform Use Cases\n\n[Page 2]\nEnterprise AI Customer Intelligence Platform — Sample PDF\nPage 2\n Document ingestion: upload this PDF and verify that the API stores it.\n Data extraction: identify customer profile, purchase facts, and support-ticket fields.\n Ticket intelligence: classify the support issue and estimate sentiment and priority.\n Customer analytics: use purchase history and support history as sample inputs",
+    "source": "ec3b55828b7942779146195fe54e260b.pdf",
+    "metadata": {
+      "source": "ec3b55828b7942779146195fe54e260b.pdf",
+      "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\documents\\ec3b55828b7942779146195fe54e260b.pdf",
+      "file_type": "pdf",
+      "chunk_id": 1,
+      "start_index": 846,
+      "end_index": 1843
+    }
+  },
+  {
+    "chunk_id": 2,
+    "text": "gence: classify the support issue and estimate sentiment and priority.\n Customer analytics: use purchase history and support history as sample inputs for analysis.\n RAG demonstration: index the document, then retrieve answers with source attribution once the document-indexing\nworkflow is connected.\nDemo data notice: This document contains fictional customer information created solely for software testing. It is not a real customer\nrecord and contains no real personal data.",
+    "source": "ec3b55828b7942779146195fe54e260b.pdf",
+    "metadata": {
+      "source": "ec3b55828b7942779146195fe54e260b.pdf",
+      "file_path": "C:\\Users\\Yoho_Lap_44\\Desktop\\enterprise_ai_platform\\data\\documents\\ec3b55828b7942779146195fe54e260b.pdf",
+      "file_type": "pdf",
+      "chunk_id": 2,
+      "start_index": 1693,
+      "end_index": 2172
+    }
+  }
+]

@@ -1,0 +1,28 @@
+from fastapi import APIRouter
+from pydantic import BaseModel, Field
+
+router = APIRouter(
+    prefix="/agent",
+    tags=["Agent"]
+)
+
+
+class AgentRequest(BaseModel):
+    goal: str = Field(..., min_length=1, max_length=5000)
+
+
+@router.post("/run")
+async def run_agent(request: AgentRequest):
+    return {
+        "goal": request.goal,
+        "status": "accepted",
+        "message": "Enterprise AI agent service is being initialized."
+    }
+
+
+@router.get("/status")
+async def agent_status():
+    return {
+        "status": "ready",
+        "max_iterations": 15
+    }

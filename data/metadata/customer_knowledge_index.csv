@@ -1,0 +1,61 @@
+document_id,file_name,customer_id,ticket_id,department,issue,status,priority,purchase_value,satisfaction
+1,customer_case_001.txt,CUST-1001,TICKET-2001,Electronics,delivery delay,Resolved,Low,3225,4
+2,customer_case_002.txt,CUST-1002,TICKET-2002,Home Appliances,damaged product,In Progress,Medium,3950,5
+3,customer_case_003.txt,CUST-1003,TICKET-2003,Fashion,payment failure,Escalated,High,4675,3
+4,customer_case_004.txt,CUST-1004,TICKET-2004,Furniture,refund request,Pending,Critical,5400,4
+5,customer_case_005.txt,CUST-1005,TICKET-2005,Computers,warranty claim,Resolved,Low,6125,5
+6,customer_case_006.txt,CUST-1006,TICKET-2006,Mobile Devices,product replacement,In Progress,Medium,6850,3
+7,customer_case_007.txt,CUST-1007,TICKET-2007,Accessories,installation issue,Escalated,High,7575,4
+8,customer_case_008.txt,CUST-1008,TICKET-2008,Kitchen Appliances,incorrect item delivered,Pending,Critical,8300,5
+9,customer_case_009.txt,CUST-1009,TICKET-2009,Gaming,missing accessory,Resolved,Low,9025,3
+10,customer_case_010.txt,CUST-1010,TICKET-2010,Networking,account login problem,In Progress,Medium,9750,4
+11,customer_case_011.txt,CUST-1011,TICKET-2011,Electronics,delivery delay,Escalated,High,10475,5
+12,customer_case_012.txt,CUST-1012,TICKET-2012,Home Appliances,damaged product,Pending,Critical,11200,3
+13,customer_case_013.txt,CUST-1013,TICKET-2013,Fashion,payment failure,Resolved,Low,11925,4
+14,customer_case_014.txt,CUST-1014,TICKET-2014,Furniture,refund request,In Progress,Medium,12650,5
+15,customer_case_015.txt,CUST-1015,TICKET-2015,Computers,warranty claim,Escalated,High,13375,3
+16,customer_case_016.txt,CUST-1016,TICKET-2016,Mobile Devices,product replacement,Pending,Critical,14100,4
+17,customer_case_017.txt,CUST-1017,TICKET-2017,Accessories,installation issue,Resolved,Low,14825,5
+18,customer_case_018.txt,CUST-1018,TICKET-2018,Kitchen Appliances,incorrect item delivered,In Progress,Medium,15550,3
+19,customer_case_019.txt,CUST-1019,TICKET-2019,Gaming,missing accessory,Escalated,High,16275,4
+20,customer_case_020.txt,CUST-1020,TICKET-2020,Networking,account login problem,Pending,Critical,17000,5
+21,customer_case_021.txt,CUST-1021,TICKET-2021,Electronics,delivery delay,Resolved,Low,17725,3
+22,customer_case_022.txt,CUST-1022,TICKET-2022,Home Appliances,damaged product,In Progress,Medium,18450,4
+23,customer_case_023.txt,CUST-1023,TICKET-2023,Fashion,payment failure,Escalated,High,19175,5
+24,customer_case_024.txt,CUST-1024,TICKET-2024,Furniture,refund request,Pending,Critical,19900,3
+25,customer_case_025.txt,CUST-1025,TICKET-2025,Computers,warranty claim,Resolved,Low,20625,4
+26,customer_case_026.txt,CUST-1026,TICKET-2026,Mobile Devices,product replacement,In Progress,Medium,21350,5
+27,customer_case_027.txt,CUST-1027,TICKET-2027,Accessories,installation issue,Escalated,High,22075,3
+28,customer_case_028.txt,CUST-1028,TICKET-2028,Kitchen Appliances,incorrect item delivered,Pending,Critical,22800,4
+29,customer_case_029.txt,CUST-1029,TICKET-2029,Gaming,missing accessory,Resolved,Low,23525,5
+30,customer_case_030.txt,CUST-1030,TICKET-2030,Networking,account login problem,In Progress,Medium,24250,3
+31,customer_case_031.txt,CUST-1031,TICKET-2031,Electronics,delivery delay,Escalated,High,24975,4
+32,customer_case_032.txt,CUST-1032,TICKET-2032,Home Appliances,damaged product,Pending,Critical,25700,5
+33,customer_case_033.txt,CUST-1033,TICKET-2033,Fashion,payment failure,Resolved,Low,26425,3
+34,customer_case_034.txt,CUST-1034,TICKET-2034,Furniture,refund request,In Progress,Medium,27150,4
+35,customer_case_035.txt,CUST-1035,TICKET-2035,Computers,warranty claim,Escalated,High,27875,5
+36,customer_case_036.txt,CUST-1036,TICKET-2036,Mobile Devices,product replacement,Pending,Critical,28600,3
+37,customer_case_037.txt,CUST-1037,TICKET-2037,Accessories,installation issue,Resolved,Low,29325,4
+38,customer_case_038.txt,CUST-1038,TICKET-2038,Kitchen Appliances,incorrect item delivered,In Progress,Medium,30050,5
+39,customer_case_039.txt,CUST-1039,TICKET-2039,Gaming,missing accessory,Escalated,High,30775,3
+40,customer_case_040.txt,CUST-1040,TICKET-2040,Networking,account login problem,Pending,Critical,31500,4
+41,customer_case_041.txt,CUST-1041,TICKET-2041,Electronics,delivery delay,Resolved,Low,32225,5
+42,customer_case_042.txt,CUST-1042,TICKET-2042,Home Appliances,damaged product,In Progress,Medium,32950,3
+43,customer_case_043.txt,CUST-1043,TICKET-2043,Fashion,payment failure,Escalated,High,33675,4
+44,customer_case_044.txt,CUST-1044,TICKET-2044,Furniture,refund request,Pending,Critical,34400,5
+45,customer_case_045.txt,CUST-1045,TICKET-2045,Computers,warranty claim,Resolved,Low,35125,3
+46,customer_case_046.txt,CUST-1046,TICKET-2046,Mobile Devices,product replacement,In Progress,Medium,35850,4
+47,customer_case_047.txt,CUST-1047,TICKET-2047,Accessories,installation issue,Escalated,High,36575,5
+48,customer_case_048.txt,CUST-1048,TICKET-2048,Kitchen Appliances,incorrect item delivered,Pending,Critical,37300,3
+49,customer_case_049.txt,CUST-1049,TICKET-2049,Gaming,missing accessory,Resolved,Low,38025,4
+50,customer_case_050.txt,CUST-1050,TICKET-2050,Networking,account login problem,In Progress,Medium,38750,5
+51,customer_case_051.txt,CUST-1051,TICKET-2051,Electronics,delivery delay,Escalated,High,39475,3
+52,customer_case_052.txt,CUST-1052,TICKET-2052,Home Appliances,damaged product,Pending,Critical,40200,4
+53,customer_case_053.txt,CUST-1053,TICKET-2053,Fashion,payment failure,Resolved,Low,40925,5
+54,customer_case_054.txt,CUST-1054,TICKET-2054,Furniture,refund request,In Progress,Medium,41650,3
+55,customer_case_055.txt,CUST-1055,TICKET-2055,Computers,warranty claim,Escalated,High,42375,4
+56,customer_case_056.txt,CUST-1056,TICKET-2056,Mobile Devices,product replacement,Pending,Critical,43100,5
+57,customer_case_057.txt,CUST-1057,TICKET-2057,Accessories,installation issue,Resolved,Low,43825,3
+58,customer_case_058.txt,CUST-1058,TICKET-2058,Kitchen Appliances,incorrect item delivered,In Progress,Medium,44550,4
+59,customer_case_059.txt,CUST-1059,TICKET-2059,Gaming,missing accessory,Escalated,High,45275,5
+60,customer_case_060.txt,CUST-1060,TICKET-2060,Networking,account login problem,Pending,Critical,46000,3
