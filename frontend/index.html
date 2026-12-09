@@ -216,6 +216,19 @@
             <label for="agentGoal">Agent Goal</label>
             <textarea id="agentGoal" rows="4" placeholder="Example: Find customer CUST-1001 and summarize their purchase history."></textarea>
             <div class="agent-actions"><button class="primary-btn" onclick="runAgent()">Submit Agent Goal <i data-lucide="arrow-up-right"></i></button><button class="secondary-btn" onclick="checkAgentStatus()">Check Agent Status</button></div>
+            <div class="result-card">
+                <h3>Email Draft — Human Approval</h3>
+                <p>Review the details before approving draft creation.</p>
+                <label for="approvalRecipient">Recipient</label>
+                <input id="approvalRecipient" type="email" placeholder="customer@example.com">
+                <label for="approvalSubject">Subject</label>
+                <input id="approvalSubject" type="text" placeholder="Email subject">
+                <label for="approvalMessage">Message</label>
+                <textarea id="approvalMessage" rows="4" placeholder="Write the email message..."></textarea>
+                <button class="primary-btn" onclick="requestEmailApproval()">Request Approval</button>
+                <button class="secondary-btn" onclick="loadPendingApprovals()">View Pending Approvals</button>
+                <div id="approvalResult"></div>
+            </div>
             <div id="agentResult" class="output-area"></div>
         </section>
 
@@ -227,4 +240,5 @@
 <script src="script.js"></script>
 </body>
 </html>
+
 

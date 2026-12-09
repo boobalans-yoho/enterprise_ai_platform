@@ -673,3 +673,113 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 
+
+// ===== HUMAN-IN-THE-LOOP APPROVAL =====
+
+async function requestEmailApproval() {
+    const recipient = $("approvalRecipient").value.trim();
+    const subject = $("approvalSubject").value.trim();
+    const message = $("approvalMessage").value.trim();
+    const output = $("approvalResult");
+
+    if (!recipient || !subject || !message) {
+        output.textContent = "Please complete all email draft fields.";
+        return;
+    }
+
+    output.textContent = "Submitting approval request...";
+
+    try {
+        const data = await apiRequest("/agent/email-draft/request", {
+            method: "POST",
+            headers: {"Content-Type": "application/json"},
+            body: JSON.stringify({recipient, subject, message})
+        });
+
+        output.innerHTML = `
+            <div class="result-card">
+                <h3>Approval Request Created</h3>
+                <p>Status: ${escapeHTML(data.status)}</p>
+                <p>Action ID: ${escapeHTML(data.action_id || "")}</p>
+                <p>Human approval is required before draft creation.</p>
+                <button class="primary-btn"
+                    onclick="approveEmailAction('${escapeHTML(data.action_id || "")}')">
+                    Approve
+                </button>
+                <button class="secondary-btn"
+                    onclick="rejectEmailAction('${escapeHTML(data.action_id || "")}')">
+                    Reject
+                </button>
+            </div>`;
+    } catch (error) {
+        output.textContent = "Approval request failed: " + error.message;
+    }
+}
+
+async function approveEmailAction(actionId) {
+    const output = $("approvalResult");
+    output.textContent = "Processing approval...";
+
+    try {
+        const data = await apiRequest(
+            `/agent/approvals/${encodeURIComponent(actionId)}/approve`,
+            {method: "POST"}
+        );
+
+        output.innerHTML = `
+            <div class="result-card">
+                <h3>Approval Processed</h3>
+                <p>Status: ${escapeHTML(data.status || "completed")}</p>
+                <p>Approval: ${escapeHTML(data.approval_status || "")}</p>
+                <p>Email draft created: ${escapeHTML(data.result?.status || "Check result")}</p>
+                <p><strong>Note:</strong> This creates a draft only. It does not send an email.</p>
+            </div>`;
+    } catch (error) {
+        output.textContent = "Approval failed: " + error.message;
+    }
+}
+
+async function rejectEmailAction(actionId) {
+    const output = $("approvalResult");
+    output.textContent = "Rejecting request...";
+
+    try {
+        const data = await apiRequest(
+            `/agent/approvals/${encodeURIComponent(actionId)}/reject`,
+            {method: "POST"}
+        );
+
+        output.textContent = "Approval request rejected. Status: " + data.status;
+    } catch (error) {
+        output.textContent = "Rejection failed: " + error.message;
+    }
+}
+
+async function loadPendingApprovals() {
+    const output = $("approvalResult");
+    output.textContent = "Loading pending approvals...";
+
+    try {
+        const data = await apiRequest("/agent/approvals/pending");
+        const pending = data.pending || [];
+
+        if (!pending.length) {
+            output.textContent = "No pending approvals.";
+            return;
+        }
+
+        output.innerHTML = pending.map(action => `
+            <div class="result-card">
+                <h3>Pending Approval</h3>
+                <p>Task: ${escapeHTML(action.task)}</p>
+                <p>Tool: ${escapeHTML(action.tool_name)}</p>
+                <button class="primary-btn"
+                    onclick="approveEmailAction('${escapeHTML(action.action_id)}')">Approve</button>
+                <button class="secondary-btn"
+                    onclick="rejectEmailAction('${escapeHTML(action.action_id)}')">Reject</button>
+            </div>
+        `).join("");
+    } catch (error) {
+        output.textContent = "Could not load approvals: " + error.message;
+    }
+}
