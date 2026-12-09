@@ -1,4 +1,4 @@
-﻿# Enterprise AI Customer Intelligence & Operations Platform
+# Enterprise AI Customer Intelligence & Operations Platform
 
 An enterprise-oriented AI platform integrating **Retrieval-Augmented Generation (RAG), intelligent AI agents, document intelligence, machine learning, NLP, and business analytics**.
 
@@ -35,6 +35,7 @@ This project combines a FastAPI backend, PostgreSQL database, hybrid document re
 - Agent planning and tool orchestration.
 - Structured task responses.
 - Execution history.
+- Human-approved email draft creation with explicit Approve/Reject workflow. Emails are not automatically sent.
 - Input, output, PII, and budget guardrails.
 
 ### 5. Business Analytics
@@ -255,6 +256,10 @@ Frontend: http://127.0.0.1:5500
 | POST | `/chat/` | AI assistant interaction |
 | POST | `/agent/run` | Execute an AI agent task |
 | GET | `/agent/status` | Agent readiness status |
+| POST | `/agent/email-draft/request` | Create an email draft approval request |
+| GET | `/agent/approvals/pending` | Retrieve pending approval requests |
+| POST | `/agent/approvals/{action_id}/approve` | Approve an email draft request |
+| POST | `/agent/approvals/{action_id}/reject` | Reject an email draft request |
 | GET | `/agent/runs/{run_id}` | Retrieve agent execution |
 | GET | `/analytics/overview` | Platform analytics |
 | GET | `/predict/status` | Prediction service status |
